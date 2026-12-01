@@ -6,7 +6,7 @@
   var URL_QUIZ = 'https://www.saveurroyale.com/quiz/';
   var EURO = 655.957;
 
-  var matrice = null, catalogue = null, etats = null, stockCharge = null;
+  var matrice = null, catalogue = null, etats = null, stockCharge = null, codeRoyaume = null;
   var etape = 0, reponses = {};
   var $ = function (id) { return document.getElementById(id); };
 
@@ -115,6 +115,7 @@
     var royaume = matrice.royaumes.filter(function (x) { return x.code === r.royaume; })[0];
     var p = catalogue.produits[r.produit];
     evenement('quiz_completed', royaume.nom);
+    codeRoyaume = r.royaume.toLowerCase();
 
     $('q-royaume-nom').textContent = royaume.nom;
     $('q-royaume-accroche').textContent = royaume.accroche;
@@ -181,11 +182,13 @@
   function partager() {
     var titre = $('q-royaume-nom').textContent;
     var texte = 'Mon royaume Saveur Royale : ' + titre + ' ! Et toi, quel est ton royaume ?';
+    // Page de partage du royaume : WhatsApp et Facebook y lisent l'image du royaume
+    var url = codeRoyaume ? URL_QUIZ + 'r/' + codeRoyaume + '.html' : URL_QUIZ;
     evenement('result_shared', titre);
     if (navigator.share) {
-      navigator.share({ title: 'Quel est ton royaume Saveur Royale ?', text: texte, url: URL_QUIZ }).catch(function () {});
+      navigator.share({ title: 'Quel est ton royaume Saveur Royale ?', text: texte, url: url }).catch(function () {});
     } else {
-      window.open('https://wa.me/?text=' + encodeURIComponent(texte + ' ' + URL_QUIZ), '_blank', 'noopener');
+      window.open('https://wa.me/?text=' + encodeURIComponent(texte + ' ' + url), '_blank', 'noopener');
       $('q-partage-retour').textContent = 'Le partage s’ouvre dans WhatsApp.';
     }
   }
