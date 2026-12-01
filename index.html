@@ -183,7 +183,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content
 .cart-btn:hover{background:var(--or);color:var(--noir);}
 .hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:8rem 2rem 5rem;position:relative;overflow:hidden;}
 .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 65%, rgba(201,165,90,0.09) 0%, transparent 65%);pointer-events:none;}
-.hero-logo{width:min(320px,72vw);margin-bottom:1.5rem;animation:fadeUp 1s ease both;}
+.hero-logo{width:min(320px,72vw);height:auto;margin-bottom:1.5rem;animation:fadeUp 1s ease both;}
 .hero-eyebrow{font-size:0.68rem;letter-spacing:0.45em;text-transform:uppercase;color:var(--or);margin-bottom:1.5rem;animation:fadeUp 1s 0.15s ease both;}
 .hero-sub em{font-style:italic;color:var(--or);font-family:'Cormorant Garamond',serif;font-size:1.15em;letter-spacing:0.05em;display:block;margin-bottom:0.5rem;} .hero-sub{max-width:440px;font-size:0.88rem;line-height:1.9;opacity:0.65;animation:fadeUp 1s 0.35s ease both;}
 .hero-cta{margin-top:3rem;display:flex;gap:1.2rem;flex-wrap:wrap;justify-content:center;animation:fadeUp 1s 0.55s ease both;}
@@ -638,7 +638,7 @@ footer p{font-size:0.72rem;opacity:0.85;letter-spacing:0.08em;line-height:1.8;}
 .age-gate{position:fixed;inset:0;background:rgba(8,6,4,0.98);z-index:9999;display:flex;justify-content:center;align-items:center;padding:2rem;backdrop-filter:blur(10px);}
 .age-gate.closed{display:none;}
 .age-gate-content{max-width:480px;text-align:center;animation:fadeUp 0.6s ease;}
-.age-gate-logo{width:200px;margin-bottom:2rem;}
+.age-gate-logo{width:200px;height:auto;margin-bottom:2rem;}
 .age-gate-title{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;color:var(--creme);margin-bottom:1.5rem;letter-spacing:0.05em;}
 .age-gate-text{font-size:0.9rem;opacity:0.75;line-height:1.8;margin-bottom:2rem;color:rgba(255,255,255,0.85);}
 .age-gate-question{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.3rem;color:var(--or);margin-bottom:2.5rem;}
@@ -1161,7 +1161,7 @@ try{if(localStorage.getItem('sr-cookies')==='oui')srChargerPixel();}catch(e){}</
 <!-- VÉRIFICATION D'ÂGE -->
 <div id="age-gate" class="age-gate">
   <div class="age-gate-content">
-    <img id="brand-logo" src="img/logo.webp" alt="Saveur Royale®" class="age-gate-logo">
+    <img id="brand-logo" src="img/logo.webp" alt="Saveur Royale®" class="age-gate-logo" width="400" height="255">
     <div class="age-gate-title">Bienvenue</div>
     <p class="age-gate-text">Pour accéder à notre site,<br>vous devez être majeur(e).</p>
     <p class="age-gate-question">Avez-vous 18 ans ou plus ?</p>
@@ -1175,7 +1175,7 @@ try{if(localStorage.getItem('sr-cookies')==='oui')srChargerPixel();}catch(e){}</
 
 
 <nav>
-  <a href="#" class="nav-logo"><img data-logo alt="Saveur Royale"><span class="nav-tagline">Liquoristerie Artisanale</span></a>
+  <a href="#" class="nav-logo"><img data-logo alt="Saveur Royale" width="400" height="255"><span class="nav-tagline">Liquoristerie Artisanale</span></a>
   <ul class="nav-links">
     <li><a href="javascript:void(0)" onclick="goTo('maison')">Notre Maison</a></li>
     <li><a href="javascript:void(0)" onclick="goTo('produits')">Nos Liqueurs</a></li>
@@ -1216,7 +1216,7 @@ try{if(localStorage.getItem('sr-cookies')==='oui')srChargerPixel();}catch(e){}</
 </section>
 
 <section class="hero">
-  <h1 class="hero-h1"><img data-logo alt="" class="hero-logo"><span class="sr-only">Saveur Royale — liqueurs et crèmes artisanales de Côte d'Ivoire</span></h1>
+  <h1 class="hero-h1"><img data-logo alt="" class="hero-logo" width="400" height="255"><span class="sr-only">Saveur Royale — liqueurs et crèmes artisanales de Côte d'Ivoire</span></h1>
   <span class="hero-eyebrow">Côte d'Ivoire<br>Liquoristerie artisanale</span>
   <p class="hero-sub"><em>Le goût de l'exception.</em><br><br>Liqueurs artisanales fièrement produites en Côte d'Ivoire.</p>
   <div class="hero-cta">
@@ -1736,7 +1736,7 @@ try{if(localStorage.getItem('sr-cookies')==='oui')srChargerPixel();}catch(e){}</
 </section>
 
 <footer>
-  <img data-logo alt="Saveur Royale" class="footer-logo">
+  <img data-logo alt="Saveur Royale" class="footer-logo" width="400" height="255">
   <div class="social-links">
     <a href="https://www.facebook.com/saveurroyale" class="social-icon" target="_blank" aria-label="Facebook">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
