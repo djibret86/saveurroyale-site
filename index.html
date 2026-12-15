@@ -526,7 +526,7 @@ section{padding:4.5rem 1.5rem;}
 .age-gate-question{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.3rem;color:var(--or);margin-bottom:2.5rem;}
 .age-gate-buttons{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-bottom:2.5rem;}
 .age-gate-buttons button{cursor:pointer;}
-.age-gate-legal{font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;opacity:0.4;line-height:2;padding-top:2rem;border-top:1px solid rgba(201,165,90,0.15);}
+.age-gate-legal{font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;opacity:0.7;line-height:2;padding-top:2rem;border-top:1px solid rgba(201,165,90,0.15);}
 @media(max-width:480px){.age-gate-buttons{flex-direction:column;}.age-gate-buttons button{width:100%;}.age-gate-logo{width:160px;}}
 
 
@@ -2085,11 +2085,26 @@ function recommendProduct(){
 function confirmAge(isAdult){
   if(isAdult){
     document.getElementById('age-gate').classList.add('closed');
+    (window.__srAgeAutres||[]).forEach(function(e){e.inert=false;});
     sessionStorage.setItem('ageVerified','true');
   } else {
     window.location.href='https://www.google.com';
   }
 }
+// Porte d'âge ouverte : le reste de la page est inaccessible (clavier, lecteurs d'écran) jusqu'à la réponse
+(function(){
+  function fermerLeReste(){
+    var ag=document.getElementById('age-gate'),ok=false;
+    try{ok=sessionStorage.getItem('ageVerified')==='true';}catch(e){}
+    if(!ag||ok||ag.classList.contains('closed'))return;
+    ag.setAttribute('role','dialog');ag.setAttribute('aria-modal','true');ag.setAttribute('aria-label',"Vérification de l'âge");
+    var autres=[].filter.call(document.body.children,function(e){return e!==ag&&e.id!=='sr-cookies'&&e.tagName!=='SCRIPT';});
+    autres.forEach(function(e){e.inert=true;});
+    window.__srAgeAutres=autres;
+    var oui=ag.querySelector('.btn-primary');if(oui)oui.focus({preventScroll:true,focusVisible:false});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fermerLeReste);else fermerLeReste();
+})();
 // Show age gate on load if not verified
 (function(){
   if(sessionStorage.getItem('ageVerified')==='true'){
