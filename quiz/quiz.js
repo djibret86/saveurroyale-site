@@ -181,12 +181,12 @@
 
   function partager() {
     var titre = $('q-royaume-nom').textContent;
-    var texte = 'Mon royaume Saveur Royale : ' + titre + ' ! Et toi, quel est ton royaume ?';
+    var texte = 'Mon royaume Saveur Royale : ' + titre + ' ! Et vous, quel est votre royaume ?';
     // Page de partage du royaume : WhatsApp et Facebook y lisent l'image du royaume
     var url = codeRoyaume ? URL_QUIZ + 'r/' + codeRoyaume + '.html' : URL_QUIZ;
     evenement('result_shared', titre);
     if (navigator.share) {
-      navigator.share({ title: 'Quel est ton royaume Saveur Royale ?', text: texte, url: url }).catch(function () {});
+      navigator.share({ title: 'Quel est votre royaume Saveur Royale ?', text: texte, url: url }).catch(function () {});
     } else {
       window.open('https://wa.me/?text=' + encodeURIComponent(texte + ' ' + url), '_blank', 'noopener');
       $('q-partage-retour').textContent = 'Le partage s’ouvre dans WhatsApp.';
