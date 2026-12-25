@@ -132,32 +132,35 @@
     var d = SRQuizMoteur.disponibilite(r, etats);
     var dispo = $('q-dispo'), cible = null, message;
     dispo.className = 'q-dispo';
-    if (d.etat === 'inconnu') {
+    // Saveur pas encore produite : jamais proposée à la commande, même si le stock est illisible
+    var epuisee = p.bientot ? 'Bientôt disponible' : 'Momentanément épuisée';
+    if (d.etat === 'inconnu' && !p.bientot) {
       dispo.hidden = true;
       cible = p;
-    } else if (d.aCommander === r.produit) {
+    } else if (d.aCommander === r.produit && d.etat !== 'inconnu') {
       dispo.hidden = false;
       dispo.classList.add(d.etat);
       dispo.textContent = d.etat === 'low' ? 'Disponible · stock limité' : 'Disponible';
       cible = p;
-    } else if (d.aCommander) {
+    } else if (d.aCommander && d.aCommander !== r.produit) {
       var rempl = catalogue.produits[d.aCommander];
       dispo.hidden = false;
       dispo.classList.add('out');
-      dispo.textContent = 'Momentanément épuisée · disponible dans votre royaume : ' + rempl.nom;
+      dispo.textContent = epuisee + ' · disponible dans votre royaume : ' + rempl.nom;
       cible = rempl;
     } else {
       dispo.hidden = false;
       dispo.classList.add('out');
-      dispo.textContent = 'Momentanément épuisée';
+      dispo.textContent = epuisee;
     }
     if (cible) {
       message = 'Bonjour Saveur Royale ! Mon royaume est « ' + royaume.nom + ' » (quiz). Je souhaite commander : ' +
         cible.nom + ' (' + catalogue.volume_cl + ' cl, ' + cible.prix.toLocaleString('fr-FR') + ' FCFA).';
       $('q-commander').textContent = 'Commander ' + (cible === p ? 'sur WhatsApp' : cible.nom + ' sur WhatsApp');
     } else {
-      message = 'Bonjour Saveur Royale ! Mon royaume est « ' + royaume.nom + ' » (quiz). La ' + p.nom +
-        ' est épuisée : pouvez-vous me prévenir de son retour ou me conseiller ?';
+      message = 'Bonjour Saveur Royale ! Mon royaume est « ' + royaume.nom + ' » (quiz). La ' + (p.bientot ? 'saveur ' : '') + p.nom +
+        (p.bientot ? ' est bientôt disponible : pouvez-vous me prévenir de sa sortie ou me conseiller ?'
+          : ' est épuisée : pouvez-vous me prévenir de son retour ou me conseiller ?');
       $('q-commander').textContent = 'Être conseillé sur WhatsApp';
     }
     $('q-commander').href = lienWhatsApp(message);

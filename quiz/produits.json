@@ -23,7 +23,8 @@
    "prix": 7000,
    "degre": 25,
    "categorie": "liqueur",
-   "image": "../img/ananas.webp",
+   "image": "../img/ananas.webp?v=2",
+   "bientot": true,
    "explication": "Élaborée à partir d'ananas mûrs, elle offre une saveur douce et vanillée aux arômes tropicaux intenses. Pure, sur glace ou en cocktail."
   },
   "citron": {
