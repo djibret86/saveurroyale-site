@@ -63,7 +63,7 @@
    "prix": 8000,
    "degre": 25,
    "categorie": "edition_limitee",
-   "image": "../img/corossol.webp",
+   "image": "../img/corossol.webp?v=2",
    "explication": "Robe rosée, notes de pomme-cannelle : ce fruit charnu au jus laiteux donne une liqueur fraîche, ronde et inattendue.",
    "badge": "Édition limitée"
   },
