@@ -82,7 +82,7 @@
    "prix": 8000,
    "degre": 25,
    "categorie": "edition_limitee",
-   "image": "../img/liqueur_cocota.webp",
+   "image": "../img/liqueur_cocota.webp?v=2",
    "explication": "Plus affirmée que sa sœur la Crème, elle dévoile une pointe légèrement acidulée qui révèle ce fruit des savanes. À déguster pure sur glace.",
    "badge": "Édition limitée"
   },
