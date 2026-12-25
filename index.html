@@ -1016,6 +1016,41 @@ h3.product-cat-label,h4.product-name{margin-top:0;font-weight:inherit;}
 .cocktails-grid:focus-visible{outline:1px solid var(--or);outline-offset:4px;}
 .prix-euro{font-family:'Jost',sans-serif;font-size:0.62em;opacity:0.75;white-space:nowrap;}
 /* Bandeau d'accès au quiz */
+/* ── LES FÊTES ROYALES (disparaît seul après le 31/12/2026) ── */
+.fetes{background:var(--noir);text-align:center;padding:calc(88px + 3.6rem) 1.5rem 2.8rem;border-bottom:1px solid rgba(201,165,90,0.35);}
+.fetes[hidden],.fetes-cta [hidden]{display:none;}
+.fetes .section-title{margin-bottom:1.2rem;}
+.fetes-trio{font-size:0.95rem;line-height:1.7;}
+.fetes-trio strong{font-weight:500;color:var(--or-clair);}
+.fetes-prix{display:flex;align-items:baseline;justify-content:center;gap:0.9rem;flex-wrap:wrap;margin:0.3rem 0 1.4rem;font-family:'Cormorant Garamond',serif;font-size:2.2rem;color:var(--or-clair);}
+.fetes-prix s{font-size:1.2rem;color:var(--texte);opacity:0.65;}
+.fetes-cta{display:flex;gap:0.9rem;justify-content:center;flex-wrap:wrap;}
+.fetes-cta button:disabled,.add-to-cart:disabled{opacity:0.45;cursor:default;pointer-events:none;}
+.fetes-note{max-width:560px;margin:1.4rem auto 0;font-size:0.82rem;line-height:1.7;opacity:0.85;}
+.fetes:not([hidden]) + .quiz-invite{padding-top:3.4rem;min-height:auto;}
+@media(max-width:768px){.fetes{padding:calc(76px + 2.6rem) 1.2rem 2.2rem;}.fetes:not([hidden]) + .quiz-invite{padding-top:2.4rem;}}
+@media(max-width:480px){.fetes-cta .btn-primary,.fetes-cta .btn-outline{width:100%;padding-left:1rem;padding-right:1rem;}}
+/* ── DISPONIBILITÉ PAS ENCORE CONNUE ── */
+.stock-attente{font-size:0.68rem;line-height:1.5;opacity:0.75;margin:0.6rem 0 0.8rem;}
+/* ── TOTAUX DU PANIER ── */
+.cart-lignes{font-size:0.85rem;line-height:1.9;margin-bottom:0.5rem;}
+.cart-lignes div{display:flex;justify-content:space-between;gap:1rem;}
+.cart-lignes .offre{color:var(--or-clair);}
+.cart-total{margin-bottom:0.4rem;}
+.cart-livraison{font-size:0.76rem;line-height:1.6;opacity:0.85;margin-bottom:1.1rem;}
+/* ── CONFIRMATION D'AJOUT : au-dessus du bouton WhatsApp ── */
+.recommend-toast{bottom:-260px;}
+.recommend-toast.visible{bottom:88px;}
+.toast-actions{display:flex;gap:0.6rem;width:100%;}
+.toast-actions button{flex:1;min-height:44px;}
+.toast-panier{background:var(--or);border:1px solid var(--or);color:var(--noir);font-family:'Jost',sans-serif;font-size:0.68rem;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;}
+.recommend-close{min-width:44px;min-height:44px;color:rgba(255,255,255,0.7);}
+/* Le bandeau cookies ne doit pas cacher le bouton de commande */
+body:has(.cart-panel.open) .sr-cookies,body:has(.order-modal-overlay.open) .sr-cookies{display:none;}
+/* ── PAIEMENT SOUHAITÉ ── */
+select.order-input{appearance:none;-webkit-appearance:none;background:#0D0907 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23C9A55A' stroke-width='1.6'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 1rem center;padding-right:2.4rem;}
+.order-note{font-size:0.76rem;line-height:1.6;opacity:0.8;}
+@media(max-width:768px){.order-input{font-size:16px;}}
 .quiz-invite{background:var(--espresso);text-align:center;padding:calc(88px + 4rem) 1.5rem 4.5rem;min-height:72vh;display:flex;flex-direction:column;align-items:center;justify-content:center;border-bottom:1px solid rgba(201,165,90,0.2);}
 .quiz-invite::before{content:'';display:block;width:64px;height:1px;background:rgba(201,165,90,0.45);margin-bottom:2rem;}
 .quiz-invite-passer{display:inline-block;margin-top:1.4rem;padding:0.6rem 0.2rem;min-height:44px;color:var(--or);font-size:0.68rem;letter-spacing:0.18em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid rgba(201,165,90,0.3);}
@@ -1089,6 +1124,19 @@ try{if(localStorage.getItem('sr-cookies')==='oui')srChargerPixel();}catch(e){}</
   <a href="javascript:void(0)" onclick="goTo('contact')">Commander</a>
   <a href="/quiz/">Découvrir mon royaume</a>
 </div>
+
+<!-- LES FÊTES ROYALES : affiché par le script jusqu'au 31/12/2026 inclus, puis masqué tout seul -->
+<section class="fetes" id="fetes" aria-labelledby="fetes-titre" hidden>
+  <span class="section-label">Jusqu'au 31 décembre</span>
+  <h2 id="fetes-titre" class="section-title">Les Fêtes <em>Royales</em></h2>
+  <p class="fetes-trio"><strong>Trio Fraîcheur</strong><br>Citron, Mandarine et Corossol</p>
+  <p class="fetes-prix"><span>19&nbsp;000 FCFA</span> <s><span class="sr-only">au lieu de </span>22&nbsp;000 FCFA</s></p>
+  <div class="fetes-cta">
+    <button type="button" class="btn-primary" id="fetes-trio-btn" onclick="ajouterTrio()" disabled>Ajouter le Trio au panier</button>
+    <a href="https://wa.me/2250544705530?text=Bonjour%20Saveur%20Royale%2C%20je%20viens%20du%20site%20et%20je%20souhaite%20le%20Trio%20Fra%C3%AEcheur%20%C3%A0%2019%C2%A0000%20FCFA." id="fetes-wa" class="btn-outline" target="_blank" rel="noopener">Commander sur WhatsApp</a>
+  </div>
+  <p class="fetes-note">Duo ou Trio avec une saveur fraîcheur : 2&nbsp;000 ou 3&nbsp;000 FCFA offerts. Coffret : + 1&nbsp;000 FCFA pour 1 bouteille, + 2&nbsp;000 FCFA pour 2 bouteilles, à demander sur WhatsApp. Crème de Chocolat hors remise.</p>
+</section>
 
 <!-- QUIZ -->
 <section class="quiz-invite" aria-labelledby="quiz-invite-titre">
@@ -1674,53 +1722,61 @@ c.addEventListener('scroll',maj,{passive:true});maj();
       <div class="order-section-title">Vos informations</div>
 
       <div class="order-field">
-        <label class="order-label">Prénom & Nom *</label>
+        <label class="order-label" for="order-name">Prénom & Nom *</label>
         <input class="order-input" type="text" id="order-name"
           placeholder="Ex : Ama Kouassi" autocomplete="name">
-      </div>
-
-      <div class="order-field">
-        <label class="order-label">Numéro WhatsApp *</label>
-        <input class="order-input" type="tel" id="order-phone"
-          placeholder="Ex : 07 00 00 00 00" autocomplete="tel">
       </div>
 
       <!-- Livraison -->
       <div class="order-section-title">Adresse de livraison (via Yango)</div>
 
       <div class="location-toggle">
-        <button class="loc-tab active" onclick="switchLocTab('geo',this)">
-          📍 Ma géolocalisation *
+        <button type="button" class="loc-tab active" onclick="switchLocTab('addr',this)">
+          🏠 Mon adresse
         </button>
-        <button class="loc-tab" onclick="switchLocTab('addr',this)">
-          🏠 Adresse manuelle
+        <button type="button" class="loc-tab" onclick="switchLocTab('geo',this)">
+          📍 Ma position GPS
         </button>
       </div>
 
-      <!-- Panneau géolocalisation -->
-      <p class="geo-required-note" id="geo-required-note">* Champ obligatoire pour la livraison via Yango</p>
-      <div class="geo-panel visible" id="geo-panel">
-        <button class="geo-btn" id="geo-btn" onclick="getLocation()">
+      <!-- Panneau adresse écrite (ouvert par défaut) -->
+      <div class="addr-panel visible" id="addr-panel">
+        <div class="order-field">
+          <label class="order-label" for="order-address">Commune et repère précis *</label>
+          <input class="order-input" type="text" id="order-address" autocomplete="street-address"
+            placeholder="Ex : Cocody Riviera 3, derrière la pharmacie">
+          <span class="landmark-hint">Repère : rue, pharmacie, église, mosquée, école, bâtiment...</span>
+        </div>
+      </div>
+
+      <!-- Panneau géolocalisation (au choix) -->
+      <div class="geo-panel" id="geo-panel">
+        <button type="button" class="geo-btn" id="geo-btn" onclick="getLocation()">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="8" stroke-dasharray="2 2"/></svg>
           Obtenir ma position GPS
         </button>
         <div class="geo-status" id="geo-status"></div>
-        <p class="landmark-hint">⚠️ Position GPS <strong>obligatoire</strong> pour la livraison Yango.<br>Si indisponible, utilise l'onglet "Adresse manuelle".</p>
+        <p class="landmark-hint">Votre téléphone vous demandera l'autorisation. Vous pouvez aussi écrire votre adresse.</p>
       </div>
 
-      <!-- Panneau adresse manuelle -->
-      <div class="addr-panel" id="addr-panel">
-        <div class="order-field">
-          <label class="order-label">Commune / Quartier *</label>
-          <input class="order-input" type="text" id="order-commune"
-            placeholder="Ex : Cocody, Riviera 3">
-        </div>
-        <div class="order-field">
-          <label class="order-label">Repère précis *</label>
-          <input class="order-input" type="text" id="order-landmark"
-            placeholder="Ex : Derrière la Pharmacie Sainte Marie, bâtiment bleu">
-          <span class="landmark-hint">Rue, pharmacie, église, mosquée, école, bâtiment...</span>
-        </div>
+      <!-- Paiement et numéro : facultatifs -->
+      <div class="order-section-title">Paiement</div>
+      <div class="order-field">
+        <label class="order-label" for="order-payment">Mode de paiement souhaité</label>
+        <select class="order-input" id="order-payment">
+          <option value="à convenir avec vous">À convenir sur WhatsApp</option>
+          <option>Wave</option>
+          <option>Orange Money</option>
+          <option>MTN</option>
+          <option>Espèces à la livraison</option>
+          <option>Carte bancaire (DJAMO)</option>
+        </select>
+        <span class="order-note">Nous confirmons votre commande et la livraison avant tout paiement.</span>
+      </div>
+      <div class="order-field">
+        <label class="order-label" for="order-phone">Autre numéro à joindre (facultatif)</label>
+        <input class="order-input" type="tel" id="order-phone"
+          placeholder="Ex : 07 00 00 00 00" autocomplete="tel">
       </div>
 
       <!-- Bouton envoi -->
@@ -1729,11 +1785,6 @@ c.addEventListener('scroll',maj,{passive:true});maj();
         Envoyer ma commande
       </button>
 
-      <div class="order-divider"><span>ou payer directement</span></div>
-      <a href="https://pay.wave.com/m/M_ci_tPzcPNYoQOXH/c/ci/" target="_blank" class="wave-modal-btn">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
-        Payer par Wave
-      </a>
       <p class="order-required-note">* Champs obligatoires · Livraison via Yango · Abidjan</p>
 
     </div>
@@ -1745,7 +1796,9 @@ c.addEventListener('scroll',maj,{passive:true});maj();
   <div class="cart-header"><div class="cart-title">Mon Panier</div><button class="close-btn" onclick="toggleCart()">✕</button></div>
   <div class="cart-items-wrap" id="cart-items-container"></div>
   <div class="cart-footer-bar">
-    <div class="cart-total"><span>Total</span><span id="cart-total-display">0 FCFA</span></div>
+    <div class="cart-lignes" id="cart-lignes" hidden></div>
+    <div class="cart-total"><span>Total hors livraison</span><span id="cart-total-display">0 FCFA</span></div>
+    <p class="cart-livraison">Livraison à Abidjan : 1&nbsp;500 à 2&nbsp;000 FCFA selon votre commune, confirmée sur WhatsApp.</p>
     <button class="order-btn" id="order-btn" onclick="openOrderModal()" disabled>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
       Envoyer la commande
@@ -1759,19 +1812,59 @@ const productImages={"passion":"img/passion.webp","citron":"img/citron.webp","an
     "mangoustan":"img/mangoustan.webp"};
 productImages["liqueur_cocota"]="img/liqueur_cocota.webp";
 const products=[
-  {id:1,key:"passion",name:"Passion",price:7000,emoji:"🍷",desc:"Premier né d'une série sûrement sans fin. Son parfum exotique annonce une attaque douce et fruitée, qui développe avec le temps des notes de miel, pour une finale ronde et chaleureuse.",specs:"75 cl · 25°",stock:"low"},
-  {id:4,key:"bissap",name:"Bissap",price:7000,emoji:"🌺",desc:"Ne vous fiez pas à la délicatesse de cette fleur. Parfum intense, robe pure, caractère corsé et longue finale — elle saura convertir les plus sceptiques.",specs:"75 cl · 35°",stock:"low"},
-  {id:3,key:"ananas",name:"Ananas",price:7000,emoji:"🍍",desc:"Élaborée à partir d'ananas juteux et mûrs, elle offre une saveur douce et vanillée aux arômes tropicaux intenses. Pure, sur glace ou en cocktail — elle ajoute une touche de sophistication et de fraîcheur à chaque occasion.",specs:"75 cl · 25°",stock:"ok"},
-  {id:2,key:"citron",name:"Citron",price:7000,emoji:"🍋",desc:"Une ode à la fraîcheur et à l'authenticité. Arôme intense de citron par infusion de zestes, douceur subtile qui équilibre l'acidité. Pure ou en cocktail, elle sublime vos desserts et transporte vos papilles vers des horizons ensoleillés.",specs:"75 cl · 35°",stock:"ok"},
-  {id:8,key:"mandarine",name:"Mandarine",price:7000,emoji:"🍊",outOfStock:true,desc:"Fraîche, vive et parfaitement équilibrée. Entre douceur fruitée et légère amertume zestée, elle offre une bouche lumineuse et juteuse. Sa finale longue et raffinée en fait une signature aromatique idéale, pure ou en cocktail.",specs:"75 cl · 25°",stock:"out"},
-  {id:7,key:"chocolat",name:"Crème de Chocolat",price:10000,emoji:"🍫",desc:"Née d'une volonté de vous offrir ce qu'il y a de meilleur. Notes de fèves de cacao, de pomme et de café en symphonie unique. Idéale en détente ou pour sublimer vos desserts — dégustez-la fraîche ou chaude au bain-marie. Agiter avant ouverture.",specs:"75 cl · 12°",stock:"low"},
-  {id:5,key:"creme_bissap",name:"Crème de Bissap",price:7000,emoji:"🌸",desc:"Si la liqueur de Bissap était le yang, la Crème de Bissap serait le yin. Texture sirupeuse, douces notes d'hibiscus mêlées d'arôme de menthe. Idéale en cocktail ou pour agrémenter vos boissons.",specs:"75 cl · 15°",stock:"low"},
-  {id:6,key:"corossol",name:"Corossol",price:8000,emoji:"🌿",badge:"Édition Limitée · 50 bouteilles",desc:"Édition limitée · Robe rosée, notes de pomme-cannelle. Ce fruit charnu au jus laiteux livre une liqueur qui surprend : fraîche, unique, inoubliable.",specs:"75 cl · 25°",stock:"ok"},
-  {id:10,key:"cocota",name:"Crème de Cocota",price:8000,emoji:"🌟",badge:"Édition Limitée · 50 bouteilles",outOfStock:false,stock:"ok",desc:"Née de l'un des fruits les plus secrets de nos terres, la Crème de Cocota est l'expression la plus douce et la plus enveloppante de notre savoir-faire. Sa robe dorée annonce une liqueur généreuse, aux notes sucrées et légèrement exotiques qui caressent le palais avec une onctuosité rare. En bouche, elle révèle toute la richesse d'un fruit que peu connaissent, mais que tous adoptent dès la première gorgée. Réservée aux initiés, elle ne se partage qu'avec ceux qui méritent l'exception.",specs:"75 cl · 15°"},
-  {id:11,key:"liqueur_cocota",name:"Liqueur de Cocota",price:8000,emoji:"🌾",badge:"Édition Limitée",stock:"ok",desc:"La sœur de caractère de notre Crème de Cocota. Plus affirmée, cette liqueur dorée de 25° dévoile une pointe légèrement acidulée qui révèle toutes les subtilités de ce fruit des savanes. Pure sur glace pour les amateurs de caractère, ou en cocktail pour réveiller vos créations.",specs:"75 cl · 25°"},
-  {id:9,key:"mangoustan",name:"Mangoustan",price:8000,emoji:"💜",badge:"Édition Limitée · 50 bouteilles",outOfStock:false,stock:"ok",desc:"La pierre précieuse qui manquait à notre couronne. Tel un philtre d'amour, elle caresse le palais d'une douceur veloutée suivie d'une note épicée qui réveille les sens. Célébrée pour ses vertus aphrodisiaques, elle fusionne avec vos écorces et racines pour vous faire connaître... la petite mort.",specs:"75 cl · 25°"}
+  {id:1,key:"passion",name:"Passion",price:7000,emoji:"🍷",desc:"Premier né d'une série sûrement sans fin. Son parfum exotique annonce une attaque douce et fruitée, qui développe avec le temps des notes de miel, pour une finale ronde et chaleureuse.",specs:"75 cl · 25°"},
+  {id:4,key:"bissap",name:"Bissap",price:7000,emoji:"🌺",desc:"Ne vous fiez pas à la délicatesse de cette fleur. Parfum intense, robe pure, caractère corsé et longue finale — elle saura convertir les plus sceptiques.",specs:"75 cl · 35°"},
+  {id:3,key:"ananas",name:"Ananas",price:7000,emoji:"🍍",desc:"Élaborée à partir d'ananas juteux et mûrs, elle offre une saveur douce et vanillée aux arômes tropicaux intenses. Pure, sur glace ou en cocktail — elle ajoute une touche de sophistication et de fraîcheur à chaque occasion.",specs:"75 cl · 25°"},
+  {id:2,key:"citron",name:"Citron",price:7000,emoji:"🍋",desc:"Une ode à la fraîcheur et à l'authenticité. Arôme intense de citron par infusion de zestes, douceur subtile qui équilibre l'acidité. Pure ou en cocktail, elle sublime vos desserts et transporte vos papilles vers des horizons ensoleillés.",specs:"75 cl · 35°"},
+  {id:8,key:"mandarine",name:"Mandarine",price:7000,emoji:"🍊",desc:"Fraîche, vive et parfaitement équilibrée. Entre douceur fruitée et légère amertume zestée, elle offre une bouche lumineuse et juteuse. Sa finale longue et raffinée en fait une signature aromatique idéale, pure ou en cocktail.",specs:"75 cl · 25°"},
+  {id:7,key:"chocolat",name:"Crème de Chocolat",price:10000,emoji:"🍫",desc:"Née d'une volonté de vous offrir ce qu'il y a de meilleur. Notes de fèves de cacao, de pomme et de café en symphonie unique. Idéale en détente ou pour sublimer vos desserts — dégustez-la fraîche ou chaude au bain-marie. Agiter avant ouverture.",specs:"75 cl · 12°"},
+  {id:5,key:"creme_bissap",name:"Crème de Bissap",price:7000,emoji:"🌸",desc:"Si la liqueur de Bissap était le yang, la Crème de Bissap serait le yin. Texture sirupeuse, douces notes d'hibiscus mêlées d'arôme de menthe. Idéale en cocktail ou pour agrémenter vos boissons.",specs:"75 cl · 15°"},
+  {id:6,key:"corossol",name:"Corossol",price:8000,emoji:"🌿",badge:"Édition Limitée · 50 bouteilles",desc:"Édition limitée · Robe rosée, notes de pomme-cannelle. Ce fruit charnu au jus laiteux livre une liqueur qui surprend : fraîche, unique, inoubliable.",specs:"75 cl · 25°"},
+  {id:10,key:"cocota",name:"Crème de Cocota",price:8000,emoji:"🌟",badge:"Édition Limitée · 50 bouteilles",desc:"Née de l'un des fruits les plus secrets de nos terres, la Crème de Cocota est l'expression la plus douce et la plus enveloppante de notre savoir-faire. Sa robe dorée annonce une liqueur généreuse, aux notes sucrées et légèrement exotiques qui caressent le palais avec une onctuosité rare. En bouche, elle révèle toute la richesse d'un fruit que peu connaissent, mais que tous adoptent dès la première gorgée. Réservée aux initiés, elle ne se partage qu'avec ceux qui méritent l'exception.",specs:"75 cl · 15°"},
+  {id:11,key:"liqueur_cocota",name:"Liqueur de Cocota",price:8000,emoji:"🌾",badge:"Édition Limitée",desc:"La sœur de caractère de notre Crème de Cocota. Plus affirmée, cette liqueur dorée de 25° dévoile une pointe légèrement acidulée qui révèle toutes les subtilités de ce fruit des savanes. Pure sur glace pour les amateurs de caractère, ou en cocktail pour réveiller vos créations.",specs:"75 cl · 25°"},
+  {id:9,key:"mangoustan",name:"Mangoustan",price:8000,emoji:"💜",badge:"Édition Limitée · 50 bouteilles",desc:"La pierre précieuse qui manquait à notre couronne. Tel un philtre d'amour, elle caresse le palais d'une douceur veloutée suivie d'une note épicée qui réveille les sens. Célébrée pour ses vertus aphrodisiaques, elle fusionne avec vos écorces et racines pour vous faire connaître... la petite mort.",specs:"75 cl · 25°"}
 ];
 let cart={};
+// Disponibilité : 'attente' tant que stock.json n'est pas lu, 'connue' ensuite, 'inconnue' si la lecture échoue.
+let etatStock='attente';
+const fcfa=n=>n.toLocaleString('fr-FR')+' FCFA';
+
+// ── LES FÊTES ROYALES ── s'arrête seule le 1er janvier 2027 à 0 h, heure d'Abidjan (GMT).
+const FETES_FIN=Date.UTC(2027,0,1);
+const FRAICHEUR=['citron','mandarine','corossol'];
+const HORS_REMISE=['chocolat'];
+function fetesActives(){return Date.now()<FETES_FIN;}
+// Chaque Trio (3 000 FCFA offerts) ou Duo (2 000 FCFA offerts) doit contenir au moins une saveur fraîcheur.
+function offreFetes(){
+  if(!fetesActives())return{trios:0,duos:0,remise:0};
+  let n=0,f=0;
+  Object.entries(cart).forEach(([id,q])=>{const k=products.find(x=>x.id==id).key;
+    if(HORS_REMISE.includes(k))return;n+=q;if(FRAICHEUR.includes(k))f+=q;});
+  const trios=Math.min(Math.floor(n/3),f);
+  const duos=(n-3*trios>=2&&f-trios>=1)?Math.min(Math.floor((n-3*trios)/2),f-trios):0;
+  return{trios,duos,remise:3000*trios+2000*duos};
+}
+function libelleOffre(o){return [o.trios?o.trios+' Trio':'',o.duos?o.duos+' Duo':''].filter(Boolean).join(' + ');}
+function totaux(){
+  const sousTotal=Object.entries(cart).reduce((t,[id,q])=>t+products.find(x=>x.id==id).price*q,0);
+  const offre=offreFetes();
+  return{sousTotal,offre,total:sousTotal-offre.remise};
+}
+function majFetes(){
+  const b=document.getElementById('fetes'),t=document.getElementById('fetes-trio-btn');
+  if(!b)return;
+  b.hidden=!fetesActives();
+  const epuise=products.some(p=>FRAICHEUR.includes(p.key)&&p.outOfStock);
+  t.disabled=etatStock==='attente'||epuise;
+  t.textContent=epuise?'Trio momentanément épuisé':'Ajouter le Trio au panier';
+  document.getElementById('fetes-wa').hidden=epuise;
+}
+function ajouterTrio(){
+  FRAICHEUR.forEach(k=>{const p=products.find(x=>x.key===k);cart[p.id]=(cart[p.id]||0)+1;});
+  renderCart();ouvrirPanier();
+  if(window.fbq) fbq('track','AddToCart',{content_name:'Trio Fraîcheur',value:19000,currency:'XOF'});
+}
+function ouvrirPanier(){closeToast();document.getElementById('cart-overlay').classList.add('open');document.getElementById('cart-panel').classList.add('open');}
 function renderProducts(){
   const categories=[
     {label:"Nos Liqueurs",keys:["passion","bissap","ananas","citron","mandarine"]},
@@ -1810,7 +1903,9 @@ function renderProducts(){
       const specs=p.specs?`<div class="product-specs">${p.specs}</div>`:'';
       // Jauge de disponibilité
       let stockHtml = '';
-      if(!p.outOfStock && p.stock){
+      if(!p.preorder && etatStock!=='connue'){
+        stockHtml=`<p class="stock-attente">${etatStock==='attente'?'Disponibilité en cours de vérification':'Disponibilité confirmée sur WhatsApp'}</p>`;
+      } else if(!p.outOfStock && p.stock){
         const stockConfig = {
           'ok':  {label:'Disponible',    color:'#4CAF50', width:'85%'},
           'low': {label:'Quelques unités',color:'#C9A55A', width:'35%'},
@@ -1831,7 +1926,7 @@ function renderProducts(){
         ? `<button class="notify-btn" onclick="notifyRestock('${safeName}')">Me prévenir du retour</button>`
         : p.preorder
         ? `<button class="preorder-btn" onclick="preorderProduct('${safeName}',${p.price},${dep},'${(etaTxt||'Disponible sous 30 jours').replace(/'/g,"\\'")}')">Précommander</button>`
-        : `<button class="add-to-cart" onclick="addToCart(${p.id})">Sélectionner</button>`;
+        : `<button class="add-to-cart" onclick="addToCart(${p.id})"${etatStock==='attente'?' disabled':''}>Sélectionner</button>`;
       const cardClass = p.outOfStock ? 'product-card out-of-stock' : 'product-card';
       return `<div class="${cardClass}">${vis}<div class="product-body">${badge}<h4 class="product-name">${p.name}</h4><div class="product-desc">${p.desc}</div>${specs}${stockHtml}${eta}${serieHtml}<div class="product-footer"><div class="product-price">${p.price.toLocaleString('fr-FR')} FCFA<span class="prix-euro"> · ≈ ${(p.price/655.957).toFixed(2).replace('.',',')} €</span></div>${stockBtn}</div></div></div>`;
     }).join('');
@@ -1852,18 +1947,21 @@ function renderCart(){
   const count=Object.values(cart).reduce((a,b)=>a+b,0);
   document.getElementById('cart-count').textContent=count;
   const c=document.getElementById('cart-items-container'),btn=document.getElementById('order-btn');
-  let total=0;
+  const lignes=document.getElementById('cart-lignes');
   if(count===0){c.innerHTML='<div class="cart-empty">Votre panier est vide.<br>Découvrez nos liqueurs ci-dessous.</div>';
   const waveBtnE=document.getElementById('wave-pay-btn');
-  if(waveBtnE) waveBtnE.classList.remove('enabled');document.getElementById('cart-total-display').textContent='0 FCFA';btn.disabled=true;return;}
+  if(waveBtnE) waveBtnE.classList.remove('enabled');lignes.hidden=true;document.getElementById('cart-total-display').textContent='0 FCFA';btn.disabled=true;return;}
   let html='';
   Object.entries(cart).forEach(([id,qty])=>{
-    const p=products.find(x=>x.id==id),sub=p.price*qty;total+=sub;
+    const p=products.find(x=>x.id==id),sub=p.price*qty;
     const img=productImages[p.key];
     const th=img?`<img class="cart-item-img" src="${img}" alt="${p.name}">`:`<span style="font-size:1.5rem;width:50px;text-align:center">${p.emoji}</span>`;
     html+=`<div class="cart-item">${th}<div class="cart-item-info"><div class="cart-item-name">${p.name}</div><div class="cart-item-price">${sub.toLocaleString('fr-FR')} FCFA</div></div><div class="qty-controls"><button class="qty-btn" onclick="changeQty(${id},-1)">−</button><span class="qty-val">${qty}</span><button class="qty-btn" onclick="changeQty(${id},+1)">+</button></div></div>`;
   });
-  c.innerHTML=html;document.getElementById('cart-total-display').textContent=total.toLocaleString('fr-FR')+' FCFA';btn.disabled=false;
+  const {sousTotal,offre,total}=totaux();
+  c.innerHTML=html;document.getElementById('cart-total-display').textContent=fcfa(total);btn.disabled=false;
+  lignes.hidden=!offre.remise;
+  lignes.innerHTML=offre.remise?`<div><span>Sous-total</span><span>${fcfa(sousTotal)}</span></div><div class="offre"><span>Les Fêtes Royales (${libelleOffre(offre)})</span><span>− ${fcfa(offre.remise)}</span></div>`:'';
   const waveBtn=document.getElementById('wave-pay-btn');
   if(waveBtn) waveBtn.classList.add('enabled');
 }
@@ -1874,22 +1972,23 @@ function toggleCart(){document.getElementById('cart-overlay').classList.toggle('
 
 // ── MODAL COMMANDE ──
 let geoLocation = null;
-let locMode = 'geo'; // 'geo' ou 'addr'
+let locMode = 'addr'; // 'addr' (adresse écrite, par défaut) ou 'geo'
 
 function openOrderModal(){
   if(Object.keys(cart).length === 0) return;
 
   // Remplir le récap
+  renderCart();
   let itemsHtml = '';
-  let total = 0;
+  const {offre,total} = totaux();
   Object.entries(cart).forEach(([id,qty])=>{
     const p = products.find(x=>x.id==id);
     const sub = p.price*qty;
-    total += sub;
     itemsHtml += `${p.name} × ${qty} = ${sub.toLocaleString('fr-FR')} FCFA\n`;
   });
+  if(offre.remise) itemsHtml += `Les Fêtes Royales (${libelleOffre(offre)}) = − ${fcfa(offre.remise)}\n`;
   document.getElementById('modal-items-list').textContent = itemsHtml;
-  document.getElementById('modal-total-line').textContent = 'Total : ' + total.toLocaleString('fr-FR') + ' FCFA';
+  document.getElementById('modal-total-line').textContent = 'Total hors livraison : ' + fcfa(total);
 
   // Ouvrir le modal
   document.getElementById('order-modal-overlay').classList.add('open');
@@ -1917,9 +2016,6 @@ function switchLocTab(mode, el){
     document.getElementById('geo-btn').classList.remove('error');
     document.getElementById('geo-status').textContent = '';
   }
-  // Afficher/masquer la note obligatoire
-  const note = document.getElementById('geo-required-note');
-  if(note) note.style.display = mode==='geo' ? 'block' : 'none';
 }
 
 function getLocation(){
@@ -1943,7 +2039,7 @@ function getLocation(){
     function(err){
       btn.innerHTML = '📍 Réessayer la géolocalisation';
       btn.classList.add('error');
-      status.textContent = 'Accès refusé. Utilise l\'adresse manuelle ou partage ta position sur WhatsApp.';
+      status.textContent = 'Position indisponible. Écrivez votre adresse, ou partagez votre position sur WhatsApp.';
       geoLocation = null;
     },
     {enableHighAccuracy: true, timeout: 10000}
@@ -1957,59 +2053,49 @@ function submitOrderForm(){
   if(!name){
     showFormError('Merci de renseigner votre prénom et nom.'); return;
   }
-  if(!phone){
-    showFormError('Merci de renseigner votre numéro WhatsApp.'); return;
-  }
-  if(!srTelOk(phone)){
+  if(phone && !srTelOk(phone)){
     showFormError('Numéro invalide : 10 chiffres commençant par 01, 05 ou 07 (ou indicatif étranger).'); return;
   }
 
   let locationStr = '';
   if(locMode === 'geo'){
     if(!geoLocation){
-      // Géolocalisation obligatoire si onglet GPS actif
-      document.getElementById('geo-status').textContent = '⚠️ Localisation obligatoire. Appuie sur le bouton ci-dessus.';
       document.getElementById('geo-btn').classList.add('error');
       document.getElementById('geo-btn').scrollIntoView({behavior:'smooth', block:'center'});
-      document.getElementById('geo-status').textContent = '⚠️ Utilise l\'onglet Adresse manuelle si la géolocalisation est indisponible.';
+      document.getElementById('geo-status').textContent = 'Appuyez sur le bouton pour partager votre position, ou écrivez votre adresse.';
       return;
     }
     const mapsUrl = `https://www.google.com/maps?q=${geoLocation.lat},${geoLocation.lng}`;
     locationStr = `📍 Position GPS : ${mapsUrl}\n💡 Je peux aussi partager ma position en direct sur WhatsApp.`;
   } else {
-    const commune  = document.getElementById('order-commune').value.trim();
-    const landmark = document.getElementById('order-landmark').value.trim();
-    if(!commune){
-      showFormError('Merci de renseigner votre commune / quartier.'); 
-      document.getElementById('order-commune').focus();
+    const adresse = document.getElementById('order-address').value.trim();
+    if(adresse.length < 4){
+      showFormError('Merci de renseigner votre commune et un repère précis.');
+      document.getElementById('order-address').focus();
       return;
     }
-    if(!landmark){
-      showFormError('Merci de renseigner un repère précis (pharmacie, église, mosquée, bâtiment...).');
-      document.getElementById('order-landmark').focus();
-      return;
-    }
-    locationStr = `📍 Commune : ${commune}\n🏠 Repère : ${landmark}`;
+    locationStr = `📍 Adresse : ${adresse}`;
   }
 
   // Construction du message WhatsApp
   let msg = `Bonjour Saveur Royale ! 🍷\n\n`;
   msg += `👤 *${name}*\n`;
-  msg += `📱 WhatsApp : ${phone}\n\n`;
+  if(phone) msg += `📱 Numéro à joindre : ${phone}\n`;
+  msg += `\n`;
   msg += `🛒 *Commande :*\n`;
 
-  let total = 0;
+  const {offre,total} = totaux();
   Object.entries(cart).forEach(([id,qty])=>{
     const p = products.find(x=>x.id==id);
     const sub = p.price*qty;
-    total += sub;
     msg += `• ${p.name} × ${qty} = ${sub.toLocaleString('fr-FR')} FCFA\n`;
   });
 
-  msg += `\n💰 *TOTAL : ${total.toLocaleString('fr-FR')} FCFA*\n\n`;
+  if(offre.remise) msg += `🎁 Les Fêtes Royales (${libelleOffre(offre)}) : − ${fcfa(offre.remise)}\n`;
+  msg += `\n💰 *TOTAL hors livraison : ${fcfa(total)}*\n\n`;
   msg += `🚗 *Livraison Yango :*\n${locationStr}\n\n`;
-  msg += `💙 *Paiement Wave :*\nhttps://pay.wave.com/m/M_ci_tPzcPNYoQOXH/c/ci/\nMontant à saisir : ${total.toLocaleString('fr-FR')} FCFA\n\n`;
-  msg += `Merci de confirmer la disponibilité et l\'heure de livraison estimée. 🙏`;
+  msg += `💳 Mode de paiement souhaité : ${document.getElementById('order-payment').value}\n\n`;
+  msg += `Merci de confirmer la disponibilité, les frais et l\'heure de livraison. 🙏`;
 
   if(window.fbq) fbq('track','Purchase',{value:total,currency:'XOF'});
   window.open(`https://wa.me/2250544705530?text=${encodeURIComponent(msg)}`, '_blank');
@@ -2060,13 +2146,18 @@ function showRecommendToast(productName, productKey){
   lastAddedProduct = {name: productName, key: productKey};
   document.getElementById('recommend-toast-name').innerHTML = '<strong>' + productName + '</strong>';
   const toast = document.getElementById('recommend-toast');
+  // Bandeau cookies encore affiché : la confirmation se place au-dessus de lui
+  const ck = document.getElementById('sr-cookies');
+  toast.style.bottom = ck && ck.classList.contains('visible') ? (ck.offsetHeight + 24) + 'px' : '';
   toast.classList.add('visible');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(closeToast, 5000);
+  toastTimer = setTimeout(closeToast, 7000);
 }
 
 function closeToast(){
-  document.getElementById('recommend-toast').classList.remove('visible');
+  const t = document.getElementById('recommend-toast');
+  t.style.bottom = '';
+  t.classList.remove('visible');
 }
 
 function recommendProduct(){
@@ -2151,13 +2242,18 @@ function sendProRequest(){
   window.open(`https://wa.me/2250544705530?text=${encodeURIComponent(msg)}`,'_blank');
 }
 
-renderProducts();renderCart();
+renderProducts();renderCart();majFetes();
+setInterval(function(){const b=document.getElementById('fetes');if(b&&b.hidden===fetesActives()){majFetes();renderCart();}},30000);
+// Réseau trop lent ou fichier absent : après 8 s, la commande redevient possible, disponibilité confirmée sur WhatsApp.
+function stockInconnu(){if(etatStock!=='attente')return;etatStock='inconnue';renderProducts();majFetes();}
+setTimeout(stockInconnu,8000);
 // Disponibilités réelles : stock.json est mis à jour depuis le stock de l'app (aucune quantité publiée).
 fetch('stock.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{
-  if(!d||!d.etats)return;
+  if(!d||!d.etats){stockInconnu();return;}
+  etatStock='connue';
   products.forEach(p=>{const e=d.etats[p.key];if(!e||p.preorder)return;
     p.outOfStock=e==='out';p.stock=e==='out'?'out':e;});
-  renderProducts();
+  renderProducts();majFetes();
   // Fiches produits pour Google : disponibilité d'après le même stock (aucune quantité publiée)
   try{const ld=document.getElementById('sr-ld'),g=JSON.parse(ld.textContent);
     g['@graph'].forEach(n=>{if(n['@type']!=='ItemList')return;
@@ -2166,17 +2262,18 @@ fetch('stock.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{
         if(p&&p.preorder)it.offers.availability='https://schema.org/PreOrder';
         else if(e)it.offers.availability='https://schema.org/'+(e==='out'?'OutOfStock':e==='low'?'LimitedAvailability':'InStock');});});
     ld.textContent=JSON.stringify(g);}catch(err){}
-}).catch(()=>{});
+}).catch(stockInconnu);
 </script>
 <!-- ── TOAST RECOMMANDER ── -->
 <div class="recommend-toast" id="recommend-toast">
   <div class="recommend-toast-content">
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-    <span id="recommend-toast-name">Passion</span> ajouté au panier
-    <button class="recommend-btn" id="recommend-btn" onclick="recommendProduct()">
-      Recommander ✦
-    </button>
-    <button class="recommend-close" onclick="closeToast()">✕</button>
+    <span><span id="recommend-toast-name">Passion</span> ajouté au panier</span>
+    <button class="recommend-close" onclick="closeToast()" aria-label="Fermer">✕</button>
+    <div class="toast-actions">
+      <button type="button" class="toast-panier" onclick="ouvrirPanier()">Voir mon panier</button>
+      <button type="button" class="recommend-btn" id="recommend-btn" onclick="recommendProduct()">Recommander ✦</button>
+    </div>
   </div>
 </div>
 
