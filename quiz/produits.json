@@ -64,7 +64,7 @@
    "prix": 8000,
    "degre": 25,
    "categorie": "edition_limitee",
-   "image": "../img/corossol.webp?v=2",
+   "image": "../img/corossol.webp?v=3",
    "explication": "Robe dorée, notes de pomme-cannelle : ce fruit charnu au jus laiteux donne une liqueur fraîche, ronde et inattendue.",
    "badge": "Édition limitée"
   },
@@ -73,7 +73,7 @@
    "prix": 8000,
    "degre": 15,
    "categorie": "creme",
-   "image": "../img/cocota.webp?v=2",
+   "image": "../img/cocota.webp?v=3",
    "explication": "Robe dorée, notes sucrées et légèrement exotiques, onctuosité rare : la crème douce et délicatement acidulée que vous recherchez.",
    "badge": "Édition limitée",
    "explication_voisin": "Robe dorée, notes sucrées et légèrement exotiques, onctuosité rare. Une crème onctueuse aux notes douces et délicatement acidulées, pour découvrir une autre facette des saveurs de Cocota."
