@@ -1040,6 +1040,12 @@ h3.product-cat-label,h4.product-name{margin-top:0;font-weight:inherit;}
 .cart-lignes .offre{color:var(--or-clair);}
 .cart-total{margin-bottom:0.4rem;}
 .cart-livraison{font-size:0.76rem;line-height:1.6;opacity:0.85;margin-bottom:1.1rem;}
+/* ── CHOIX DE LA COMMUNE ── */
+.cart-commune{display:flex;flex-direction:column;gap:0.4rem;margin-bottom:0.9rem;}
+.cart-commune .order-input{padding:0.7rem 1rem;}
+.cart-commune[hidden]{display:none;}
+.cart-total{gap:1rem;}
+.cart-total span:last-child{text-align:right;}
 /* ── CONFIRMATION D'AJOUT : au-dessus du bouton WhatsApp ── */
 .recommend-toast{bottom:-260px;}
 .recommend-toast.visible{bottom:88px;}
@@ -1074,7 +1080,7 @@ function srChargerPixel(){if(window.__srPx)return;window.__srPx=1;var t=document
 try{if(localStorage.getItem('sr-cookies')==='oui')srChargerPixel();}catch(e){}</script>
 <!-- End Meta Pixel Code -->
 <script type="application/ld+json" id="sr-ld">{"@context": "https://schema.org", "@graph": [{"@type": "Store", "name": "Saveur Royale", "description": "Liqueurs et crèmes artisanales produites en Côte d'Ivoire.", "url": "https://www.saveurroyale.com/", "image": "https://www.saveurroyale.com/og-image.jpg?v=2", "telephone": "+2250544705530", "priceRange": "7000-10000 FCFA", "address": {"@type": "PostalAddress", "addressLocality": "Abidjan", "addressCountry": "CI"}, "sameAs": ["https://www.facebook.com/saveurroyale", "https://www.instagram.com/saveur_royale"]}, {"@type": "ItemList", "name": "Gamme Saveur Royale", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "Passion — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/passion.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "Bissap — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/bissap.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "Ananas — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/ananas.jpg?v=2", "offers": {"@type": "Offer", "availability": "https://schema.org/OutOfStock", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Product", "name": "Citron — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/citron.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Product", "name": "Mandarine — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/mandarine.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Product", "name": "Crème de Chocolat — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/chocolat.jpg?v=2", "offers": {"@type": "Offer", "price": "10000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Product", "name": "Crème de Bissap — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/creme_bissap.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Product", "name": "Corossol — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/corossol.jpg?v=3", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Product", "name": "Crème de Cocota — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/cocota.jpg?v=4", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Product", "name": "Liqueur de Cocota — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/liqueur_cocota.jpg?v=2", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Product", "name": "Mangoustan — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/mangoustan.jpg?v=2", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}]}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quels sont vos délais de livraison ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous livrons en moins de 24h sur Abidjan. Pour les autres villes de Côte d'Ivoire, les délais varient selon la localité — contactez-nous sur WhatsApp pour confirmer."}}, {"@type": "Question", "name": "Quels sont les frais de livraison ?", "acceptedAnswer": {"@type": "Answer", "text": "Les frais de livraison varient entre 1 500 et 2 000 FCFA sur Abidjan selon votre zone. Pour les livraisons hors Abidjan, le tarif est communiqué à la commande."}}, {"@type": "Question", "name": "Quels moyens de paiement acceptez-vous ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous acceptons le Mobile Money (Orange Money, Wave, MTN), les espèces à la livraison, ainsi que les paiements par carte bancaire via DJAMO."}}, {"@type": "Question", "name": "Y a-t-il une commande minimum ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, vous pouvez commander à partir d'une seule bouteille. Pour les commandes en volume (revendeurs, événements), contactez-nous via le formulaire professionnel."}}, {"@type": "Question", "name": "Comment conserver mes liqueurs ?", "acceptedAnswer": {"@type": "Answer", "text": "Tant que la bouteille est scellée, conservez-la à température ambiante, dans un endroit frais et à l'abri de la lumière. Une fois ouverte, placez-la au réfrigérateur. La Crème de Chocolat doit être agitée avant chaque ouverture et se déguste fraîche ou tiède. Réchauffez seulement la portion servie, jamais la bouteille fermée."}}, {"@type": "Question", "name": "Comment fonctionne la précommande ?", "acceptedAnswer": {"@type": "Answer", "text": "Certaines de nos éditions limitées sont proposées en précommande avant leur mise en bouteille. Vous réservez votre exemplaire en versant un acompte de 50 % du prix, et vous réglez le solde à la livraison. La disponibilité annoncée sur chaque fiche vous indique le délai estimé — nous vous contactons dès que votre bouteille est prête."}}, {"@type": "Question", "name": "Les éditions limitées sont-elles disponibles en permanence ?", "acceptedAnswer": {"@type": "Answer", "text": "Non — le Corossol et le Mangoustan sont produits en quantités limitées. Nous vous conseillons de passer commande rapidement pour ne pas manquer ces cuvées exceptionnelles."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quels sont vos délais de livraison ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous livrons en moins de 24h sur Abidjan. Pour les autres villes de Côte d'Ivoire, les délais varient selon la localité — contactez-nous sur WhatsApp pour confirmer."}}, {"@type": "Question", "name": "Quels sont les frais de livraison ?", "acceptedAnswer": {"@type": "Answer", "text": "La livraison coûte 1 500 FCFA à Adjamé, Cocody, Koumassi, Marcory, au Plateau et à Treichville. Elle coûte 2 000 FCFA à Abobo, Anyama, Attécoubé, Bingerville, Port-Bouët, Songon et Yopougon, et 1 000 FCFA à Faya. Ailleurs, le tarif est communiqué à la commande."}}, {"@type": "Question", "name": "Quels moyens de paiement acceptez-vous ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous acceptons le Mobile Money (Orange Money, Wave, MTN), les espèces à la livraison, ainsi que les paiements par carte bancaire via DJAMO."}}, {"@type": "Question", "name": "Y a-t-il une commande minimum ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, vous pouvez commander à partir d'une seule bouteille. Pour les commandes en volume (revendeurs, événements), contactez-nous via le formulaire professionnel."}}, {"@type": "Question", "name": "Comment conserver mes liqueurs ?", "acceptedAnswer": {"@type": "Answer", "text": "Tant que la bouteille est scellée, conservez-la à température ambiante, dans un endroit frais et à l'abri de la lumière. Une fois ouverte, placez-la au réfrigérateur. La Crème de Chocolat doit être agitée avant chaque ouverture et se déguste fraîche ou tiède. Réchauffez seulement la portion servie, jamais la bouteille fermée."}}, {"@type": "Question", "name": "Comment fonctionne la précommande ?", "acceptedAnswer": {"@type": "Answer", "text": "Certaines de nos éditions limitées sont proposées en précommande avant leur mise en bouteille. Vous réservez votre exemplaire en versant un acompte de 50 % du prix, et vous réglez le solde à la livraison. La disponibilité annoncée sur chaque fiche vous indique le délai estimé — nous vous contactons dès que votre bouteille est prête."}}, {"@type": "Question", "name": "Les éditions limitées sont-elles disponibles en permanence ?", "acceptedAnswer": {"@type": "Answer", "text": "Non — le Corossol et le Mangoustan sont produits en quantités limitées. Nous vous conseillons de passer commande rapidement pour ne pas manquer ces cuvées exceptionnelles."}}]}</script>
 <link rel="preload" as="image" href="img/accueil-mobile.webp?v=3" media="(max-width:768px)">
 <link rel="preload" as="image" href="img/accueil-large.webp?v=4" media="(min-width:769px)">
 </head><body>
@@ -1555,7 +1561,7 @@ try{if(localStorage.getItem('sr-cookies')==='oui')srChargerPixel();}catch(e){}</
         <span>Quels sont les frais de livraison ?</span>
         <span class="faq-icon">+</span>
       </div>
-      <div class="faq-a">Les frais de livraison varient entre 1 500 et 2 000 FCFA sur Abidjan selon votre zone. Pour les livraisons hors Abidjan, le tarif est communiqué à la commande.</div>
+      <div class="faq-a">La livraison coûte 1 500 FCFA à Adjamé, Cocody, Koumassi, Marcory, au Plateau et à Treichville. Elle coûte 2 000 FCFA à Abobo, Anyama, Attécoubé, Bingerville, Port-Bouët, Songon et Yopougon, et 1 000 FCFA à Faya. Ailleurs, le tarif est communiqué à la commande.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q" onclick="toggleFaq(this)">
@@ -1657,7 +1663,7 @@ try{if(localStorage.getItem('sr-cookies')==='oui')srChargerPixel();}catch(e){}</
         <span class="livraison-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span>
         <div>
           <span class="livraison-label">Frais de livraison</span>
-          <span class="livraison-val">1 500 — 2 000 FCFA</span>
+          <span class="livraison-val">1 000 à 2 000 FCFA</span>
         </div>
       </div>
     </div>
@@ -1730,6 +1736,10 @@ c.addEventListener('scroll',maj,{passive:true});maj();
 
       <!-- Livraison -->
       <div class="order-section-title">Adresse de livraison</div>
+      <div class="order-field">
+        <label class="order-label" for="commune-commande">Votre commune *</label>
+        <select class="order-input choix-commune" id="commune-commande" onchange="choisirCommune(this.value)"></select>
+      </div>
 
       <div class="location-toggle">
         <button type="button" class="loc-tab active" onclick="switchLocTab('addr',this)">
@@ -1743,11 +1753,11 @@ c.addEventListener('scroll',maj,{passive:true});maj();
       <!-- Panneau adresse écrite (ouvert par défaut) -->
       <div class="addr-panel visible" id="addr-panel">
         <div class="order-field">
-          <label class="order-label" for="order-address">Commune et repère précis *</label>
+          <label class="order-label" for="order-address">Quartier et repère précis *</label>
           <input class="order-input" type="text" id="order-address" autocomplete="street-address"
-            placeholder="Ex : Cocody Riviera 3, derrière la pharmacie">
+            placeholder="Ex : Riviera 3, derrière la pharmacie">
           <span class="landmark-hint">Repère : rue, pharmacie, église, mosquée, école, bâtiment...</span>
-          <span class="order-note">Hors d'Abidjan : indiquez votre ville, nous vous donnons le délai et le tarif sur WhatsApp.</span>
+          <span class="order-note">Hors d'Abidjan : écrivez aussi votre ville, nous vous donnons le délai et le tarif sur WhatsApp.</span>
         </div>
       </div>
 
@@ -1798,9 +1808,13 @@ c.addEventListener('scroll',maj,{passive:true});maj();
   <div class="cart-header"><div class="cart-title">Mon Panier</div><button class="close-btn" onclick="toggleCart()">✕</button></div>
   <div class="cart-items-wrap" id="cart-items-container"></div>
   <div class="cart-footer-bar">
+    <div class="cart-commune" id="cart-commune" hidden>
+      <label class="order-label" for="commune-panier">Votre commune</label>
+      <select class="order-input choix-commune" id="commune-panier" onchange="choisirCommune(this.value)"></select>
+    </div>
     <div class="cart-lignes" id="cart-lignes" hidden></div>
-    <div class="cart-total"><span>Total hors livraison</span><span id="cart-total-display">0 FCFA</span></div>
-    <p class="cart-livraison">Livraison à Abidjan : 1&nbsp;500 à 2&nbsp;000 FCFA selon votre commune, confirmée sur WhatsApp.</p>
+    <div class="cart-total"><span id="cart-total-label">Total hors livraison</span><span id="cart-total-display">0 FCFA</span></div>
+    <p class="cart-livraison" id="cart-livraison">Livraison à Abidjan : 1&nbsp;000 à 2&nbsp;000 FCFA selon votre commune.</p>
     <button class="order-btn" id="order-btn" onclick="openOrderModal()" disabled>
       <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
       Envoyer la commande
@@ -1855,6 +1869,39 @@ function totaux(){
   const sousTotal=Object.entries(cart).reduce((t,[id,q])=>t+products.find(x=>x.id==id).price*q,0);
   const offre=offrePacks();
   return{sousTotal,offre,total:sousTotal-offre.remise};
+}
+// ── LIVRAISON PAR COMMUNE ── un seul endroit pour changer un tarif.
+// null = tarif pas encore fixé : le client voit alors la fourchette des autres tarifs.
+const FRAIS_LIVRAISON={
+  "Abobo":2000,"Adjamé":1500,"Anyama":2000,"Attécoubé":2000,"Bingerville":2000,"Cocody":1500,"Faya (Cocody)":1000,
+  "Koumassi":1500,"Marcory":1500,"Plateau":1500,"Port-Bouët":2000,"Songon":2000,"Treichville":1500,"Yopougon":2000
+};
+const montantsLivraison=Object.values(FRAIS_LIVRAISON).filter(f=>typeof f==='number');
+const FRAIS_FOURCHETTE=[Math.min(...montantsLivraison),Math.max(...montantsLivraison)];
+const AILLEURS='ailleurs';
+let commune='';
+const fourchette=(a,b)=>a===b?fcfa(a):a.toLocaleString('fr-FR')+' à '+fcfa(b);
+// null tant que la commune n'est pas choisie, ou hors des communes listées (tarif donné sur WhatsApp).
+function fraisLivraison(){
+  if(!Object.prototype.hasOwnProperty.call(FRAIS_LIVRAISON,commune))return null;
+  const f=FRAIS_LIVRAISON[commune];
+  return typeof f==='number'?[f,f]:FRAIS_FOURCHETTE;
+}
+function totalLivre(total){
+  const f=fraisLivraison();
+  return f?{label:'Total livraison comprise',texte:fourchette(total+f[0],total+f[1]),frais:fourchette(f[0],f[1]),exact:f[0]===f[1]}
+    :{label:'Total hors livraison',texte:fcfa(total),frais:'',exact:false};
+}
+function remplirCommunes(){
+  const options='<option value="">Choisir ma commune</option>'
+    +Object.keys(FRAIS_LIVRAISON).map(c=>{const f=FRAIS_LIVRAISON[c];return `<option value="${c}">${c}${typeof f==='number'?' : '+fcfa(f):''}</option>`;}).join('')
+    +`<option value="${AILLEURS}">Ailleurs : tarif sur WhatsApp</option>`;
+  document.querySelectorAll('.choix-commune').forEach(s=>{s.innerHTML=options;s.value=commune;});
+}
+function choisirCommune(c){
+  commune=c;
+  document.querySelectorAll('.choix-commune').forEach(s=>{s.value=c;});
+  renderCart();majRecap();
 }
 function majFetes(){
   const b=document.getElementById('fetes'),t=document.getElementById('fetes-trio-btn');
@@ -1960,9 +2007,10 @@ function renderCart(){
   document.getElementById('cart-count').textContent=count;
   const c=document.getElementById('cart-items-container'),btn=document.getElementById('order-btn');
   const lignes=document.getElementById('cart-lignes');
+  document.getElementById('cart-commune').hidden=count===0;
   if(count===0){c.innerHTML='<div class="cart-empty">Votre panier est vide.<br>Découvrez nos liqueurs ci-dessous.</div>';
   const waveBtnE=document.getElementById('wave-pay-btn');
-  if(waveBtnE) waveBtnE.classList.remove('enabled');lignes.hidden=true;document.getElementById('cart-total-display').textContent='0 FCFA';btn.disabled=true;return;}
+  if(waveBtnE) waveBtnE.classList.remove('enabled');lignes.hidden=true;document.getElementById('cart-total-label').textContent='Total hors livraison';document.getElementById('cart-livraison').textContent='Livraison à Abidjan : '+fourchette(...FRAIS_FOURCHETTE)+' selon votre commune.';document.getElementById('cart-total-display').textContent='0 FCFA';btn.disabled=true;return;}
   let html='';
   Object.entries(cart).forEach(([id,qty])=>{
     const p=products.find(x=>x.id==id),sub=p.price*qty;
@@ -1971,9 +2019,17 @@ function renderCart(){
     html+=`<div class="cart-item">${th}<div class="cart-item-info"><div class="cart-item-name">${p.name}</div><div class="cart-item-price">${sub.toLocaleString('fr-FR')} FCFA</div></div><div class="qty-controls"><button class="qty-btn" onclick="changeQty(${id},-1)">−</button><span class="qty-val">${qty}</span><button class="qty-btn" onclick="changeQty(${id},+1)">+</button></div></div>`;
   });
   const {sousTotal,offre,total}=totaux();
-  c.innerHTML=html;document.getElementById('cart-total-display').textContent=fcfa(total);btn.disabled=false;
-  lignes.hidden=!offre.remise;
-  lignes.innerHTML=offre.remise?`<div><span>Sous-total</span><span>${fcfa(sousTotal)}</span></div><div class="offre"><span>${offre.nom} (${libelleOffre(offre)})</span><span>− ${fcfa(offre.remise)}</span></div>`:'';
+  const livre=totalLivre(total);
+  c.innerHTML=html;btn.disabled=false;
+  document.getElementById('cart-total-label').textContent=livre.label;
+  document.getElementById('cart-total-display').textContent=livre.texte;
+  document.getElementById('cart-livraison').textContent=commune===AILLEURS?'Nous vous donnons le tarif et le délai sur WhatsApp.'
+    :!livre.frais?'Livraison à Abidjan : '+fourchette(...FRAIS_FOURCHETTE)+'. Choisissez votre commune pour voir votre total.'
+    :(livre.exact?'':'Montant exact confirmé sur WhatsApp. ')+'Clients Platinum : la livraison à Abidjan vous est offerte.';
+  lignes.hidden=!offre.remise&&!livre.frais;
+  lignes.innerHTML=lignes.hidden?'':`<div><span>Sous-total</span><span>${fcfa(sousTotal)}</span></div>`
+    +(offre.remise?`<div class="offre"><span>${offre.nom} (${libelleOffre(offre)})</span><span>− ${fcfa(offre.remise)}</span></div>`:'')
+    +(livre.frais?`<div><span>Livraison ${commune}</span><span>${livre.frais}</span></div>`:'');
   const waveBtn=document.getElementById('wave-pay-btn');
   if(waveBtn) waveBtn.classList.add('enabled');
 }
@@ -1986,11 +2042,8 @@ function toggleCart(){document.getElementById('cart-overlay').classList.toggle('
 let geoLocation = null;
 let locMode = 'addr'; // 'addr' (adresse écrite, par défaut) ou 'geo'
 
-function openOrderModal(){
-  if(Object.keys(cart).length === 0) return;
-
-  // Remplir le récap
-  renderCart();
+// Récapitulatif en haut du formulaire, refait à chaque changement de commune
+function majRecap(){
   let itemsHtml = '';
   const {offre,total} = totaux();
   Object.entries(cart).forEach(([id,qty])=>{
@@ -1999,8 +2052,16 @@ function openOrderModal(){
     itemsHtml += `${p.name} × ${qty} = ${sub.toLocaleString('fr-FR')} FCFA\n`;
   });
   if(offre.remise) itemsHtml += `${offre.nom} (${libelleOffre(offre)}) = − ${fcfa(offre.remise)}\n`;
+  const livre = totalLivre(total);
+  if(livre.frais) itemsHtml += `Livraison ${commune} = ${livre.frais}\n`;
   document.getElementById('modal-items-list').textContent = itemsHtml;
-  document.getElementById('modal-total-line').textContent = 'Total hors livraison : ' + fcfa(total);
+  document.getElementById('modal-total-line').textContent = livre.label + ' : ' + livre.texte;
+}
+
+function openOrderModal(){
+  if(Object.keys(cart).length === 0) return;
+  renderCart();
+  majRecap();
 
   // Ouvrir le modal
   document.getElementById('order-modal-overlay').classList.add('open');
@@ -2069,6 +2130,12 @@ function submitOrderForm(){
     showFormError('Numéro invalide : 10 chiffres commençant par 01, 05 ou 07 (ou indicatif étranger).'); return;
   }
 
+  if(!commune){
+    showFormError('Merci de choisir votre commune.');
+    document.getElementById('commune-commande').focus();
+    return;
+  }
+
   let locationStr = '';
   if(locMode === 'geo'){
     if(!geoLocation){
@@ -2082,7 +2149,7 @@ function submitOrderForm(){
   } else {
     const adresse = document.getElementById('order-address').value.trim();
     if(adresse.length < 4){
-      showFormError('Merci de renseigner votre commune et un repère précis.');
+      showFormError('Merci de renseigner votre quartier et un repère précis.');
       document.getElementById('order-address').focus();
       return;
     }
@@ -2104,10 +2171,12 @@ function submitOrderForm(){
   });
 
   if(offre.remise) msg += `🎁 ${offre.nom} (${libelleOffre(offre)}) : − ${fcfa(offre.remise)}\n`;
-  msg += `\n💰 *TOTAL hors livraison : ${fcfa(total)}*\n\n`;
-  msg += `🚗 *Livraison Yango :*\n${locationStr}\n\n`;
+  const livre = totalLivre(total);
+  if(livre.frais) msg += `🚗 Livraison ${commune} : ${livre.frais}\n`;
+  msg += `\n💰 *${livre.label.replace('Total','TOTAL')} : ${livre.texte}*\n\n`;
+  msg += `🚗 *Livraison Yango :*\n🏘️ Commune : ${commune===AILLEURS?'hors liste, tarif à me donner':commune}\n${locationStr}\n\n`;
   msg += `💳 Mode de paiement souhaité : ${document.getElementById('order-payment').value}\n\n`;
-  msg += `Merci de confirmer la disponibilité, les frais et l\'heure de livraison. 🙏`;
+  msg += `Merci de confirmer la disponibilité${livre.exact?'':', les frais'} et l\'heure de livraison. 🙏`;
 
   if(window.fbq) fbq('track','InitiateCheckout',{value:total,currency:'XOF'});
   window.open(`https://wa.me/2250544705530?text=${encodeURIComponent(msg)}`, '_blank');
@@ -2261,7 +2330,7 @@ function sendProRequest(){
   window.open(`https://wa.me/2250544705530?text=${encodeURIComponent(msg)}`,'_blank');
 }
 
-renderProducts();renderCart();majFetes();
+remplirCommunes();renderProducts();renderCart();majFetes();
 setInterval(function(){const b=document.getElementById('fetes');if(b&&b.hidden===fetesActives()){majFetes();renderCart();}},30000);
 // Réseau trop lent ou fichier absent : après 8 s, la commande redevient possible, disponibilité confirmée sur WhatsApp.
 function stockInconnu(){if(etatStock!=='attente')return;etatStock='inconnue';renderProducts();majFetes();}
