@@ -766,6 +766,13 @@ section{padding:4.5rem 1.5rem;}
 .suite-btn.wave:hover{background:#0F52B5;}
 .lien-wave{color:#7DB8FF;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
 .suite-avenir{border:1px dashed var(--or);padding:1rem;text-align:center;color:var(--or);}
+.suite-etape{font-weight:500;color:#fff;font-size:1.05rem;margin:0 0 0.6rem!important;}
+.suite-envoi{border-top:1px solid rgba(201,165,90,0.35);margin-top:1.2rem;padding-top:1.2rem;}
+.suite-envoi:not(.pret) .suite-btn{background:none;color:var(--or);}
+.suite-lien{background:none;border:0;padding:0.7rem 0;min-height:44px;color:var(--or);font:400 0.92rem 'Jost',sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer;}
+.commande-attente{position:fixed;left:12px;right:12px;bottom:12px;z-index:160;max-width:560px;margin:0 auto;min-height:56px;padding:0.8rem 1rem;font:500 0.98rem 'Jost',sans-serif;background:var(--or);color:#080604;border:0;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,0.5);}
+.commande-attente[hidden]{display:none;}
+.commande-attente:not([hidden])~.wa-float{bottom:84px;}
 .suite-qr summary{cursor:pointer;color:var(--or);padding:0.7rem 0;min-height:44px;}
 .suite-qr div{background:#fff;padding:14px;width:228px;max-width:100%;margin:0.4rem auto 0.8rem;}
 .suite-qr svg{display:block;width:100%;height:auto;}
@@ -1085,7 +1092,7 @@ function srChargerPixel(){if(window.__srPx)return;window.__srPx=1;var t=document
 try{if(localStorage.getItem('sr-cookies')==='oui')srChargerPixel();}catch(e){}</script>
 <!-- End Meta Pixel Code -->
 <script type="application/ld+json" id="sr-ld">{"@context": "https://schema.org", "@graph": [{"@type": "Store", "name": "Saveur Royale", "description": "Liqueurs et crèmes artisanales produites en Côte d'Ivoire.", "url": "https://www.saveurroyale.com/", "image": "https://www.saveurroyale.com/og-image.jpg?v=2", "telephone": "+2250544705530", "priceRange": "7000-10000 FCFA", "address": {"@type": "PostalAddress", "addressLocality": "Abidjan", "addressCountry": "CI"}, "sameAs": ["https://www.facebook.com/saveurroyale", "https://www.instagram.com/saveur_royale"]}, {"@type": "ItemList", "name": "Gamme Saveur Royale", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "Passion — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/passion.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/passion/"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "Bissap — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/bissap.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/bissap/"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "Ananas — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/ananas.jpg?v=2", "offers": {"@type": "Offer", "availability": "https://schema.org/OutOfStock", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/ananas/"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Product", "name": "Citron — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/citron.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/citron/"}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Product", "name": "Mandarine — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/mandarine.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/mandarine/"}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Product", "name": "Crème de Chocolat — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/chocolat.jpg?v=2", "offers": {"@type": "Offer", "price": "10000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/chocolat/"}}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Product", "name": "Crème de Bissap — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/creme_bissap.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/creme-bissap/"}}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Product", "name": "Corossol — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/corossol.jpg?v=3", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/corossol/"}}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Product", "name": "Crème de Cocota — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/cocota.jpg?v=4", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/cocota/"}}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Product", "name": "Liqueur de Cocota — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/liqueur_cocota.jpg?v=2", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/liqueur-cocota/"}}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Product", "name": "Mangoustan — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/mangoustan.jpg?v=2", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/mangoustan/"}}}]}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quels sont vos délais de livraison ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous livrons en moins de 24h sur Abidjan. Pour les autres villes de Côte d'Ivoire, les délais varient selon la localité — contactez-nous sur WhatsApp pour confirmer."}}, {"@type": "Question", "name": "Quels sont les frais de livraison ?", "acceptedAnswer": {"@type": "Answer", "text": "La livraison coûte 1 500 FCFA à Adjamé, Cocody, Koumassi, Marcory, au Plateau et à Treichville. Elle coûte 2 000 FCFA à Abobo, Anyama, Attécoubé, Bingerville, Port-Bouët, Songon et Yopougon, et 1 000 FCFA à Faya. Ailleurs, le tarif est communiqué à la commande."}}, {"@type": "Question", "name": "Quels moyens de paiement acceptez-vous ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous acceptons deux moyens de paiement : Wave, et les espèces remises au livreur. Avec Wave, un bouton et un QR code vous sont proposés après l'envoi de votre commande."}}, {"@type": "Question", "name": "Y a-t-il une commande minimum ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, vous pouvez commander à partir d'une seule bouteille. Pour les commandes en volume (revendeurs, événements), contactez-nous via le formulaire professionnel."}}, {"@type": "Question", "name": "Comment conserver mes liqueurs ?", "acceptedAnswer": {"@type": "Answer", "text": "Tant que la bouteille est scellée, conservez-la à température ambiante, dans un endroit frais et à l'abri de la lumière. Une fois ouverte, placez-la au réfrigérateur. La Crème de Chocolat doit être agitée avant chaque ouverture et se déguste fraîche ou tiède. Réchauffez seulement la portion servie, jamais la bouteille fermée."}}, {"@type": "Question", "name": "Comment fonctionne la précommande ?", "acceptedAnswer": {"@type": "Answer", "text": "Certaines de nos éditions limitées sont proposées en précommande avant leur mise en bouteille. Vous réservez votre exemplaire en versant un acompte de 50 % du prix, et vous réglez le solde à la livraison. La disponibilité annoncée sur chaque fiche vous indique le délai estimé — nous vous contactons dès que votre bouteille est prête."}}, {"@type": "Question", "name": "Les éditions limitées sont-elles disponibles en permanence ?", "acceptedAnswer": {"@type": "Answer", "text": "Non — le Corossol et le Mangoustan sont produits en quantités limitées. Nous vous conseillons de passer commande rapidement pour ne pas manquer ces cuvées exceptionnelles."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quels sont vos délais de livraison ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous livrons en moins de 24h sur Abidjan. Pour les autres villes de Côte d'Ivoire, les délais varient selon la localité — contactez-nous sur WhatsApp pour confirmer."}}, {"@type": "Question", "name": "Quels sont les frais de livraison ?", "acceptedAnswer": {"@type": "Answer", "text": "La livraison coûte 1 500 FCFA à Adjamé, Cocody, Koumassi, Marcory, au Plateau et à Treichville. Elle coûte 2 000 FCFA à Abobo, Anyama, Attécoubé, Bingerville, Port-Bouët, Songon et Yopougon, et 1 000 FCFA à Faya. Ailleurs, le tarif est communiqué à la commande."}}, {"@type": "Question", "name": "Quels moyens de paiement acceptez-vous ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous acceptons deux moyens de paiement : Wave, et les espèces remises au livreur. Avec Wave, vous payez d'abord, par bouton ou QR code, puis vous nous envoyez votre commande sur WhatsApp. Si une saveur est presque épuisée ou si vous habitez hors des communes de la liste, nous confirmons votre commande avant le paiement."}}, {"@type": "Question", "name": "Y a-t-il une commande minimum ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, vous pouvez commander à partir d'une seule bouteille. Pour les commandes en volume (revendeurs, événements), contactez-nous via le formulaire professionnel."}}, {"@type": "Question", "name": "Comment conserver mes liqueurs ?", "acceptedAnswer": {"@type": "Answer", "text": "Tant que la bouteille est scellée, conservez-la à température ambiante, dans un endroit frais et à l'abri de la lumière. Une fois ouverte, placez-la au réfrigérateur. La Crème de Chocolat doit être agitée avant chaque ouverture et se déguste fraîche ou tiède. Réchauffez seulement la portion servie, jamais la bouteille fermée."}}, {"@type": "Question", "name": "Comment fonctionne la précommande ?", "acceptedAnswer": {"@type": "Answer", "text": "Certaines de nos éditions limitées sont proposées en précommande avant leur mise en bouteille. Vous réservez votre exemplaire en versant un acompte de 50 % du prix, et vous réglez le solde à la livraison. La disponibilité annoncée sur chaque fiche vous indique le délai estimé — nous vous contactons dès que votre bouteille est prête."}}, {"@type": "Question", "name": "Les éditions limitées sont-elles disponibles en permanence ?", "acceptedAnswer": {"@type": "Answer", "text": "Non — le Corossol et le Mangoustan sont produits en quantités limitées. Nous vous conseillons de passer commande rapidement pour ne pas manquer ces cuvées exceptionnelles."}}]}</script>
 <link rel="preload" as="image" href="img/accueil-mobile.webp?v=3" media="(max-width:768px)">
 <link rel="preload" as="image" href="img/accueil-large.webp?v=4" media="(min-width:769px)">
 </head><body>
@@ -1593,7 +1600,7 @@ try{if(localStorage.getItem('sr-cookies')==='oui')srChargerPixel();}catch(e){}</
         <span>Quels moyens de paiement acceptez-vous ?</span>
         <span class="faq-icon">+</span>
       </div>
-      <div class="faq-a">Nous acceptons deux moyens de paiement : Wave, et les espèces remises au livreur. Avec Wave, un bouton et un QR code vous sont proposés après l'envoi de votre commande.</div>
+      <div class="faq-a">Nous acceptons deux moyens de paiement : Wave, et les espèces remises au livreur. Avec Wave, vous payez d'abord, par bouton ou QR code, puis vous nous envoyez votre commande sur WhatsApp. Si une saveur est presque épuisée ou si vous habitez hors des communes de la liste, nous confirmons votre commande avant le paiement.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q" onclick="toggleFaq(this)">
@@ -1729,6 +1736,7 @@ c.addEventListener('scroll',maj,{passive:true});maj();
 <div class="sr-cookies-btns"><button type="button" class="sr-non" onclick="srCookies('non')">Refuser</button><button type="button" class="sr-ok" onclick="srCookies('oui')">Accepter</button></div></div>
 <script>function srCookies(v){try{localStorage.setItem('sr-cookies',v);}catch(e){}document.getElementById('sr-cookies').classList.remove('visible');if(v==='oui')srChargerPixel();}
 (function(){var c=null;try{c=localStorage.getItem('sr-cookies');}catch(e){}if(!c)document.getElementById('sr-cookies').classList.add('visible');})();</script>
+<button type="button" class="commande-attente" id="commande-attente" onclick="ouvrirAttente()" hidden></button>
 <a href="https://wa.me/2250544705530?text=Bonjour%20Saveur%20Royale%2C%20je%20viens%20du%20site%20et%20je%20souhaite%20commander." class="wa-float" id="wa-float" target="_blank" rel="noopener" aria-label="Commander sur WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2.1 1.3 2.4 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg></a>
 <script>(function(){var b=document.getElementById('wa-float'),h=document.querySelector('.hero');function u(){var o=document.querySelector('.cart-panel.open,.order-modal-overlay.open,#mobile-menu.open');b.classList.toggle('visible',!o&&scrollY>(h?h.offsetHeight*0.8:500));}addEventListener('scroll',u,{passive:true});setInterval(u,800);})();</script>
 <script>(function(){var s=document.getElementById('brand-logo').src;document.querySelectorAll('img[data-logo]').forEach(function(i){i.src=s;});})();</script>
@@ -1741,7 +1749,7 @@ c.addEventListener('scroll',maj,{passive:true});maj();
       <div class="order-modal-title" id="order-modal-title">Finaliser ma commande</div>
       <button class="order-modal-close" onclick="closeOrderModal()" aria-label="Fermer">✕</button>
     </div>
-    <!-- Après l'envoi de la commande : le paiement -->
+    <!-- Après le formulaire : payer puis envoyer (Wave), ou rappel des espèces -->
     <div class="order-modal-body suite-commande" id="suite-commande" tabindex="-1" hidden></div>
     <div class="order-modal-body" id="order-form">
 
@@ -1812,8 +1820,8 @@ c.addEventListener('scroll',maj,{passive:true});maj();
 
       <!-- Bouton envoi -->
       <button class="order-submit-btn" onclick="submitOrderForm()">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-        Envoyer ma commande
+        <svg id="order-submit-icone" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span id="order-submit-texte">Envoyer ma commande</span>
       </button>
 
       <p class="order-required-note">* Champs obligatoires · Livraison via Yango à Abidjan</p>
@@ -2146,7 +2154,7 @@ function paiementImmediat(){
 function majPaiement(){
   const livre=totalLivre(totaux().total);
   document.getElementById('paiement-wave').textContent=paiementImmediat()
-    ?'Bouton et QR code juste après l\'envoi de votre commande.'
+    ?'Vous payez d\'abord, puis vous nous envoyez votre commande.'
     :livre.exact?'Vous payez dès que nous confirmons la disponibilité sur WhatsApp.'
     :commune===AILLEURS?'Vous payez dès que nous vous donnons le total sur WhatsApp.'
     :'Choisissez votre commune pour connaître le montant.';
@@ -2154,44 +2162,112 @@ function majPaiement(){
     ?'Préparez '+livre.texte+', livraison comprise.'
     :commune===AILLEURS?'Nous vous donnons le total à préparer sur WhatsApp.'
     :'Vous réglez à la réception, livraison comprise.';
+  const payer=choixPaiement()==='wave'&&paiementImmediat();
+  document.getElementById('order-submit-texte').textContent=payer?'Passer au paiement':'Envoyer ma commande';
+  document.getElementById('order-submit-icone').style.display=payer?'none':'';
 }
+// Commande Wave en attente d'envoi : gardée dans le navigateur du client (24 h au plus) dès qu'il ouvre Wave ou le QR code,
+// pour qu'un client qui a payé retrouve toujours l'étape « envoyer ». Le site ne sait pas si le paiement a abouti.
+let attente=null;
+function garderAttente(){try{attente&&attente.ouvert?localStorage.setItem('sr-commande',JSON.stringify(attente)):localStorage.removeItem('sr-commande');}catch(e){}}
+function lireAttente(){
+  try{
+    const a=JSON.parse(localStorage.getItem('sr-commande')||'null');
+    if(!a)return null;
+    if(Date.now()-a.date<864e5&&a.date<=Date.now()+6e4&&/^https:\/\/wa\.me\/2250544705530\?text=/.test(a.url)&&Number.isInteger(a.total)&&a.total>0)
+      return {mode:'wave',direct:true,exact:true,ouvert:true,date:a.date,url:a.url,total:a.total,texte:fcfa(a.total),resume:String(a.resume||''),envoyee:!!a.envoyee};
+    localStorage.removeItem('sr-commande');
+  }catch(e){}
+  return null;
+}
+function majAttente(){
+  const b=document.getElementById('commande-attente'),ouverte=document.getElementById('order-modal-overlay').classList.contains('open');
+  b.hidden=!(attente&&attente.ouvert&&!ouverte);
+  if(attente)b.textContent=attente.envoyee?'Votre commande est-elle bien partie sur WhatsApp ?':'Payé avec Wave ? Envoyez votre commande';
+}
+function ouvrirAttente(){
+  if(!attente)return;
+  montrerSuite(attente);
+  document.getElementById('order-modal-overlay').classList.add('open');
+  document.body.style.overflow='hidden';majAttente();
+}
+function finirAttente(){attente=null;garderAttente();}
 function chargerQR(){
   return window.qrcode?Promise.resolve():new Promise((ok,ko)=>{const s=document.createElement('script');s.src='/qr.js';s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
 }
-// Écran affiché une fois la commande passée à WhatsApp.
+// Wave, tout en stock : payer, puis envoyer la commande.
+function montrerPaiement(c){
+  const d=document.getElementById('suite-commande');
+  d.innerHTML=`<p id="suite-resume"></p>
+    <p class="suite-etape">1. Payez avec Wave</p>
+    <p class="suite-montant">${c.texte}</p>
+    <a class="suite-btn wave" href="${lienWave(c.total)}">Payer avec Wave</a>
+    <p>Ou touchez ce lien : <a class="lien-wave" href="${lienWave(c.total)}">${lienWave(c.total)}</a></p>
+    <details class="suite-qr"><summary>Payer avec le QR code</summary><div id="suite-qr"></div><p>Scannez-le avec le téléphone qui a votre compte Wave.</p></details>
+    <p>Livraison comprise. Vérifiez que le montant est bien ${c.texte} avant de valider. S'il n'apparaît pas, saisissez-le.</p>
+    <div class="suite-envoi" id="suite-envoi">
+      <p class="suite-etape">2. Envoyez-nous votre commande</p>
+      <p id="suite-note" role="status"></p>
+      <a class="suite-btn" id="suite-payee" href="${c.url}" target="_blank" rel="noopener"></a>
+      <button type="button" class="suite-btn clair" id="suite-partie">C'est envoyé</button>
+      <button type="button" class="suite-lien" id="suite-modifier"></button>
+    </div>`;
+  document.getElementById('suite-resume').textContent=c.resume;
+  const $=i=>document.getElementById(i);
+  const maj=()=>{
+    $('suite-envoi').classList.toggle('pret',!!c.ouvert);
+    $('suite-note').textContent=c.envoyee?'Votre commande est écrite dans WhatsApp. Appuyez sur Envoyer, et joignez si possible le reçu Wave.'
+      :c.ouvert?'Paiement fait ? Envoyez votre commande : sans elle, nous ne savons pas quoi vous livrer.'
+      :'Après le paiement, revenez sur cette page pour envoyer votre commande.';
+    $('suite-payee').textContent=c.envoyee?'Rouvrir WhatsApp':"J'ai payé, j'envoie ma commande";
+    $('suite-partie').hidden=!c.envoyee;
+    $('suite-modifier').textContent=c.ouvert?"Je n'ai pas payé, modifier ma commande":'Modifier ma commande';
+    $('suite-modifier').hidden=!!c.envoyee;
+  };
+  const ouvert=()=>{if(c.ouvert)return;c.ouvert=true;c.date=Date.now();attente=c;garderAttente();maj();};
+  maj();
+  d.querySelectorAll('.suite-btn.wave,.lien-wave').forEach(a=>a.addEventListener('click',ouvert));
+  $('suite-payee').addEventListener('click',e=>{
+    if(!c.ouvert){e.preventDefault();$('suite-note').textContent="Payez d'abord avec Wave ou le QR code, puis envoyez votre commande.";d.querySelector('.suite-btn.wave').focus();return;}
+    c.envoyee=true;attente=c;garderAttente();setTimeout(maj,0);
+  });
+  $('suite-partie').onclick=()=>{finirAttente();closeOrderModal();};
+  $('suite-modifier').onclick=()=>{finirAttente();if(Object.keys(cart).length)openOrderModal();else closeOrderModal();};
+  const qr=d.querySelector('.suite-qr');
+  qr.addEventListener('toggle',()=>{if(qr.open)ouvert();});
+  chargerQR().then(()=>{const q=qrcode(0,'M');q.addData(lienWave(c.total));q.make();
+    const z=$('suite-qr');if(!z||!qr.isConnected)return;
+    z.innerHTML=q.createSvgTag({cellSize:4,margin:0,scalable:true,alt:'QR code Wave, '+c.texte});
+    // sur ordinateur, le QR code est ouvert d'office
+    if(window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches)qr.open=true;
+  }).catch(()=>{qr.hidden=true;});
+}
+// Retour de Wave : l'étape 2 vient à l'écran.
+document.addEventListener('visibilitychange',()=>{
+  const z=document.getElementById('suite-envoi');
+  if(!document.hidden&&attente&&attente.ouvert&&z&&document.getElementById('order-modal-overlay').classList.contains('open'))z.scrollIntoView({behavior:'smooth',block:'center'});
+});
+// Écran affiché après le formulaire.
 function montrerSuite(c){
   const d=document.getElementById('suite-commande');
-  const etape=c.mode==='especes'
-    ?(c.exact?`<p>Le jour de la livraison, préparez en espèces pour le livreur :</p><p class="suite-montant">${c.texte}</p>`
-      :'<p>Nous vous donnons le total à préparer pour le livreur sur WhatsApp.</p>')
-    :c.direct?`<button type="button" class="suite-btn" id="suite-envoyee">J'ai envoyé ma commande, je paie</button>
-      <div id="suite-wave" hidden><p>Montant à payer, livraison comprise :</p><p class="suite-montant">${c.texte}</p>
-      ${WAVE?`<a class="suite-btn wave" href="${lienWave(c.total)}">Payer avec Wave</a>
-      <p>Ou touchez ce lien : <a class="lien-wave" href="${lienWave(c.total)}">${lienWave(c.total)}</a></p>
-      <details class="suite-qr"><summary>Payer avec le QR code</summary><div id="suite-qr"></div><p>Scannez-le avec le téléphone qui a votre compte Wave.</p></details>
-      <p>Vérifiez que le montant est bien ${c.texte} avant de valider. S'il n'apparaît pas, saisissez-le.</p>`:'<p class="suite-avenir">Lien de paiement Wave à venir</p>'}</div>`
-    :c.exact?`<p>Attendez notre confirmation avant de payer : nous vérifions que vos bouteilles sont disponibles. ${WAVE?'Le lien Wave est déjà dans votre message, pour un montant de '+c.texte+'.':'Lien de paiement Wave à venir.'}</p>`
-    :'<p>Nous vous donnons le total et le lien de paiement Wave sur WhatsApp. Ne payez rien avant.</p>';
-  d.innerHTML=`<p>Votre commande est écrite dans WhatsApp. <strong>Appuyez sur Envoyer</strong> pour que nous la recevions.</p>
-    <a class="suite-btn clair" href="${c.url}" target="_blank" rel="noopener">Rouvrir WhatsApp</a>`+etape;
+  if(c.direct)montrerPaiement(c);
+  else{
+    const etape=c.mode==='especes'
+      ?(c.exact?`<p>Le jour de la livraison, préparez en espèces pour le livreur :</p><p class="suite-montant">${c.texte}</p>`
+        :'<p>Nous vous donnons le total à préparer pour le livreur sur WhatsApp.</p>')
+      :c.exact?`<p>Ne payez pas encore : nous vérifions que vos bouteilles sont disponibles. Dès notre confirmation, payez ${c.texte} avec le lien Wave de votre message.</p>`
+      :'<p>Nous vous donnons le total et le lien de paiement Wave sur WhatsApp. Ne payez rien avant.</p>';
+    d.innerHTML=`<p>Votre commande est écrite dans WhatsApp. <strong>Appuyez sur Envoyer</strong> pour que nous la recevions.</p>
+      <a class="suite-btn clair" href="${c.url}" target="_blank" rel="noopener">Rouvrir WhatsApp</a>`+etape;
+  }
   document.getElementById('order-form').hidden=true;d.hidden=false;
-  document.getElementById('order-modal-title').textContent=c.direct?'Envoyer, puis payer':'Envoyer ma commande';
+  document.getElementById('order-modal-title').textContent=c.direct?'Payer, puis envoyer':'Envoyer ma commande';
   document.getElementById('order-modal').scrollTop=0;d.focus({preventScroll:true});
-  const b=document.getElementById('suite-envoyee');
-  if(!b)return;
-  b.onclick=()=>{
-    b.hidden=true;document.getElementById('suite-wave').hidden=false;
-    if(!WAVE)return;
-    const qr=d.querySelector('.suite-qr');
-    chargerQR().then(()=>{const q=qrcode(0,'M');q.addData(lienWave(c.total));q.make();
-      document.getElementById('suite-qr').innerHTML=q.createSvgTag({cellSize:4,margin:0,scalable:true,alt:'QR code Wave, '+c.texte});
-      // sur ordinateur, le QR code est ouvert d'office
-      if(window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches)qr.open=true;
-    }).catch(()=>{qr.hidden=true;});
-  };
+  if(c.direct&&c.ouvert)document.getElementById('suite-envoi').scrollIntoView({block:'center'});
 }
 
 function openOrderModal(){
+  if(attente&&attente.ouvert){ouvrirAttente();return;}
   if(Object.keys(cart).length === 0) return;
   renderCart();
   majRecap();
@@ -2207,6 +2283,7 @@ function openOrderModal(){
 function closeOrderModal(){
   document.getElementById('order-modal-overlay').classList.remove('open');
   document.body.style.overflow = '';
+  majAttente();
 }
 
 // Fermer si clic sur l'overlay
@@ -2321,13 +2398,18 @@ function submitOrderForm(){
   const direct=mode==='wave'&&paiementImmediat();
   msg += mode==='especes'?`💵 *Paiement : espèces au livreur${livre.exact?', '+livre.texte:''}*\n\n`
     :!livre.exact?`💙 *Paiement : Wave*, dès que vous me donnez le total\n\n`
-    :`💙 *Paiement : Wave, ${livre.texte}*\n${direct?'Lien de paiement :':'Je paie avec ce lien, après votre confirmation :'}\n${lienWave(total+fraisLivraison()[0])}\n\n`;
-  msg += `Merci de confirmer la disponibilité${livre.exact?'':', les frais'} et l\'heure de livraison. 🙏`;
+    :direct?`💙 *Paiement : Wave, ${livre.texte}*\nJ'indique avoir payé avant d'envoyer ce message. À vérifier sur votre compte Wave.\n\n`
+    :`💙 *Paiement : Wave, ${livre.texte}*\nPas encore payé. Je paie avec ce lien, après votre confirmation :\n${lienWave(total+fraisLivraison()[0])}\n\n`;
+  msg += direct?`Merci de confirmer le paiement et l\'heure de livraison. 🙏`:`Merci de confirmer la disponibilité${livre.exact?'':', les frais'} et l\'heure de livraison. 🙏`;
 
   if(window.fbq) fbq('track','InitiateCheckout',{value:total,currency:'XOF'});
   const url=`https://wa.me/2250544705530?text=${encodeURIComponent(msg)}`;
-  window.open(url,'_blank');
-  montrerSuite({mode,direct,url,exact:livre.exact,texte:livre.texte,total:livre.exact?total+fraisLivraison()[0]:0});
+  // Wave : rien ne part ici, le client paie d'abord. Sinon WhatsApp s'ouvre tout de suite.
+  if(!direct)window.open(url,'_blank');
+  const resume=Object.entries(cart).map(([id,q])=>products.find(x=>x.id==id).name+' × '+q).join(', ')+'. Livraison : '+commune+'.';
+  const c={mode,direct,url,resume,exact:livre.exact,texte:livre.texte,total:livre.exact?total+fraisLivraison()[0]:0};
+  if(direct)attente=c;
+  montrerSuite(c);
 }
 
 
@@ -2478,6 +2560,9 @@ function sendProRequest(){
 }
 
 reprendrePanier();remplirCommunes();renderProducts();renderCart();majFetes();
+// Page rechargée après Wave, ou navigateur rouvert : la commande à envoyer revient.
+attente=lireAttente();
+if(attente){if(new URL(location.href).searchParams.has('ajouter'))majAttente();else ouvrirAttente();}
 setInterval(function(){const b=document.getElementById('fetes');if(b&&b.hidden===fetesActives()){majFetes();renderCart();}},30000);
 // Réseau trop lent ou fichier absent : après 8 s, la commande redevient possible, disponibilité confirmée sur WhatsApp.
 function stockInconnu(){if(etatStock!=='attente')return;etatStock='inconnue';renderProducts();majFetes();suiteStock();}
