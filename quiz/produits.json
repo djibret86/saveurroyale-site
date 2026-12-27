@@ -7,7 +7,7 @@
    "prix": 7000,
    "degre": 25,
    "categorie": "liqueur",
-   "image": "../img/passion.webp",
+   "image": "../img/passion.webp?v=2",
    "explication": "Un parfum exotique, une attaque douce et fruitée, des notes de miel et une finale ronde et chaleureuse."
   },
   "bissap": {
@@ -15,7 +15,7 @@
    "prix": 7000,
    "degre": 35,
    "categorie": "liqueur",
-   "image": "../img/bissap.webp",
+   "image": "../img/bissap.webp?v=2",
    "explication": "Parfum intense, robe pure, caractère corsé et longue finale : la saveur florale intense que vous recherchez."
   },
   "ananas": {
@@ -32,7 +32,7 @@
    "prix": 7000,
    "degre": 35,
    "categorie": "liqueur",
-   "image": "../img/citron.webp",
+   "image": "../img/citron.webp?v=2",
    "explication": "Arôme intense de citron obtenu par infusion de zestes, adouci par une douceur subtile qui équilibre l'acidité : une fraîcheur franche, sans agressivité."
   },
   "mandarine": {
@@ -40,7 +40,7 @@
    "prix": 7000,
    "degre": 25,
    "categorie": "liqueur",
-   "image": "../img/mandarine.webp",
+   "image": "../img/mandarine.webp?v=2",
    "explication": "Fraîche et vive, entre douceur fruitée et légère amertume zestée, avec une finale longue et raffinée."
   },
   "chocolat": {
@@ -56,7 +56,7 @@
    "prix": 7000,
    "degre": 15,
    "categorie": "creme",
-   "image": "../img/creme_bissap.webp",
+   "image": "../img/creme_bissap.webp?v=2",
    "explication": "Texture sirupeuse, douces notes d'hibiscus mêlées d'arôme de menthe : le pendant tendre de notre liqueur de Bissap, idéal en cocktail."
   },
   "corossol": {
@@ -92,7 +92,7 @@
    "prix": 8000,
    "degre": 25,
    "categorie": "edition_limitee",
-   "image": "../img/mangoustan.webp",
+   "image": "../img/mangoustan.webp?v=2",
    "explication": "Une douceur veloutée et une note tannique : le fruit rare, à la structure affirmée, que votre palais recherche.",
    "badge": "Édition limitée"
   }
