@@ -1,11 +1,11 @@
 {
-  "maj": "2026-12-04",
+  "maj": "2026-12-27",
   "regle": "0 bouteille = out, 1 à 5 = low, 6 et plus = ok",
   "etats": {
     "passion": "ok",
     "chocolat": "ok",
     "citron": "ok",
-    "ananas": "out",
+    "ananas": "ok",
     "bissap": "ok",
     "creme_bissap": "out",
     "corossol": "ok",
