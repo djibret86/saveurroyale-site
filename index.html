@@ -749,45 +749,28 @@ section{padding:4.5rem 1.5rem;}
 }
 
 
-/* ── BOUTON WAVE PANIER ── */
-.wave-pay-btn{
-  display:flex;align-items:center;justify-content:center;gap:0.6rem;
-  width:100%;padding:0.9rem;margin-top:0.6rem;
-  background:linear-gradient(135deg,#1AA7EC,#0D8DCC);
-  color:#fff;text-decoration:none;
-  font-family:'Jost',sans-serif;font-size:0.75rem;
-  letter-spacing:0.15em;text-transform:uppercase;
-  transition:all 0.3s;min-height:44px;
-  pointer-events:none;opacity:0.4;
-}
-.wave-pay-btn.enabled{pointer-events:all;opacity:1;}
-.wave-pay-btn:hover{background:linear-gradient(135deg,#0D8DCC,#0A6FA0);transform:translateY(-1px);}
-
-/* ── BOUTON WAVE MODAL ── */
-.order-divider{
-  display:flex;align-items:center;gap:1rem;
-  margin:1.2rem 0 1rem;
-}
-.order-divider::before,.order-divider::after{
-  content:'';flex:1;height:1px;
-  background:rgba(201,165,90,0.15);
-}
-.order-divider span{
-  font-size:0.6rem;letter-spacing:0.2em;
-  text-transform:uppercase;color:rgba(255,255,255,0.3);
-  white-space:nowrap;
-}
-.wave-modal-btn{
-  display:flex;align-items:center;justify-content:center;gap:0.7rem;
-  width:100%;padding:0.9rem;
-  background:linear-gradient(135deg,#1AA7EC,#0D8DCC);
-  color:#fff;text-decoration:none;
-  font-family:'Jost',sans-serif;font-size:0.75rem;
-  letter-spacing:0.15em;text-transform:uppercase;
-  transition:all 0.3s;margin-bottom:0.8rem;min-height:44px;
-}
-.wave-modal-btn:hover{background:linear-gradient(135deg,#0D8DCC,#0A6FA0);}
-
+/* ── PAIEMENT : WAVE OU ESPÈCES ── */
+.paiement-choix{display:grid;gap:0.7rem;margin-bottom:1.4rem;}
+.paiement-choix label{display:flex;gap:0.9rem;align-items:flex-start;padding:0.95rem 1rem;border:1px solid rgba(201,165,90,0.35);cursor:pointer;}
+.paiement-choix label:has(input:checked){border-color:var(--or);background:rgba(201,165,90,0.12);}
+.paiement-choix label:has(input:focus-visible){outline:2px solid var(--or);outline-offset:2px;}
+.paiement-choix input{flex:none;width:20px;height:20px;margin:0.15rem 0 0;accent-color:#C9A55A;}
+.paiement-choix strong{display:block;font-weight:500;font-size:0.98rem;color:#fff;}
+.paiement-choix label>span>span{display:block;font-size:0.84rem;line-height:1.5;color:rgba(255,255,255,0.78);}
+.suite-commande{font-size:0.95rem;line-height:1.65;color:rgba(255,255,255,0.88);outline:none;}
+.suite-commande p{margin:0 0 1rem;}
+.suite-montant{font-family:'Cormorant Garamond',serif;font-size:2rem;line-height:1.2;color:var(--or);}
+.suite-btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;padding:0.8rem 1rem;margin:0 0 0.9rem;font:500 1rem 'Jost',sans-serif;text-align:center;text-decoration:none;cursor:pointer;border:1px solid var(--or);background:var(--or);color:#080604;}
+.suite-btn.clair{background:none;color:var(--or);}
+.suite-btn.wave{background:#1565D8;border-color:#1565D8;color:#fff;}
+.suite-btn.wave:hover{background:#0F52B5;}
+.lien-wave{color:#7DB8FF;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+.suite-avenir{border:1px dashed var(--or);padding:1rem;text-align:center;color:var(--or);}
+.suite-qr summary{cursor:pointer;color:var(--or);padding:0.7rem 0;min-height:44px;}
+.suite-qr div{background:#fff;padding:14px;width:228px;max-width:100%;margin:0.4rem auto 0.8rem;}
+.suite-qr svg{display:block;width:100%;height:auto;}
+.suite-qr p{text-align:center;font-size:0.88rem;}
+.suite-commande [hidden]{display:none;}
 
 /* ── TOAST RECOMMANDER ── */
 .recommend-toast{
@@ -1102,7 +1085,7 @@ function srChargerPixel(){if(window.__srPx)return;window.__srPx=1;var t=document
 try{if(localStorage.getItem('sr-cookies')==='oui')srChargerPixel();}catch(e){}</script>
 <!-- End Meta Pixel Code -->
 <script type="application/ld+json" id="sr-ld">{"@context": "https://schema.org", "@graph": [{"@type": "Store", "name": "Saveur Royale", "description": "Liqueurs et crèmes artisanales produites en Côte d'Ivoire.", "url": "https://www.saveurroyale.com/", "image": "https://www.saveurroyale.com/og-image.jpg?v=2", "telephone": "+2250544705530", "priceRange": "7000-10000 FCFA", "address": {"@type": "PostalAddress", "addressLocality": "Abidjan", "addressCountry": "CI"}, "sameAs": ["https://www.facebook.com/saveurroyale", "https://www.instagram.com/saveur_royale"]}, {"@type": "ItemList", "name": "Gamme Saveur Royale", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "Passion — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/passion.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/passion/"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "Bissap — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/bissap.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/bissap/"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "Ananas — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/ananas.jpg?v=2", "offers": {"@type": "Offer", "availability": "https://schema.org/OutOfStock", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/ananas/"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Product", "name": "Citron — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/citron.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/citron/"}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Product", "name": "Mandarine — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/mandarine.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/mandarine/"}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Product", "name": "Crème de Chocolat — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/chocolat.jpg?v=2", "offers": {"@type": "Offer", "price": "10000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/chocolat/"}}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Product", "name": "Crème de Bissap — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/creme_bissap.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/creme-bissap/"}}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Product", "name": "Corossol — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/corossol.jpg?v=3", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/corossol/"}}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Product", "name": "Crème de Cocota — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/cocota.jpg?v=4", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/cocota/"}}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Product", "name": "Liqueur de Cocota — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/liqueur_cocota.jpg?v=2", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/liqueur-cocota/"}}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Product", "name": "Mangoustan — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/mangoustan.jpg?v=2", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/mangoustan/"}}}]}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quels sont vos délais de livraison ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous livrons en moins de 24h sur Abidjan. Pour les autres villes de Côte d'Ivoire, les délais varient selon la localité — contactez-nous sur WhatsApp pour confirmer."}}, {"@type": "Question", "name": "Quels sont les frais de livraison ?", "acceptedAnswer": {"@type": "Answer", "text": "La livraison coûte 1 500 FCFA à Adjamé, Cocody, Koumassi, Marcory, au Plateau et à Treichville. Elle coûte 2 000 FCFA à Abobo, Anyama, Attécoubé, Bingerville, Port-Bouët, Songon et Yopougon, et 1 000 FCFA à Faya. Ailleurs, le tarif est communiqué à la commande."}}, {"@type": "Question", "name": "Quels moyens de paiement acceptez-vous ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous acceptons le Mobile Money (Orange Money, Wave, MTN), les espèces à la livraison, ainsi que les paiements par carte bancaire via DJAMO."}}, {"@type": "Question", "name": "Y a-t-il une commande minimum ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, vous pouvez commander à partir d'une seule bouteille. Pour les commandes en volume (revendeurs, événements), contactez-nous via le formulaire professionnel."}}, {"@type": "Question", "name": "Comment conserver mes liqueurs ?", "acceptedAnswer": {"@type": "Answer", "text": "Tant que la bouteille est scellée, conservez-la à température ambiante, dans un endroit frais et à l'abri de la lumière. Une fois ouverte, placez-la au réfrigérateur. La Crème de Chocolat doit être agitée avant chaque ouverture et se déguste fraîche ou tiède. Réchauffez seulement la portion servie, jamais la bouteille fermée."}}, {"@type": "Question", "name": "Comment fonctionne la précommande ?", "acceptedAnswer": {"@type": "Answer", "text": "Certaines de nos éditions limitées sont proposées en précommande avant leur mise en bouteille. Vous réservez votre exemplaire en versant un acompte de 50 % du prix, et vous réglez le solde à la livraison. La disponibilité annoncée sur chaque fiche vous indique le délai estimé — nous vous contactons dès que votre bouteille est prête."}}, {"@type": "Question", "name": "Les éditions limitées sont-elles disponibles en permanence ?", "acceptedAnswer": {"@type": "Answer", "text": "Non — le Corossol et le Mangoustan sont produits en quantités limitées. Nous vous conseillons de passer commande rapidement pour ne pas manquer ces cuvées exceptionnelles."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quels sont vos délais de livraison ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous livrons en moins de 24h sur Abidjan. Pour les autres villes de Côte d'Ivoire, les délais varient selon la localité — contactez-nous sur WhatsApp pour confirmer."}}, {"@type": "Question", "name": "Quels sont les frais de livraison ?", "acceptedAnswer": {"@type": "Answer", "text": "La livraison coûte 1 500 FCFA à Adjamé, Cocody, Koumassi, Marcory, au Plateau et à Treichville. Elle coûte 2 000 FCFA à Abobo, Anyama, Attécoubé, Bingerville, Port-Bouët, Songon et Yopougon, et 1 000 FCFA à Faya. Ailleurs, le tarif est communiqué à la commande."}}, {"@type": "Question", "name": "Quels moyens de paiement acceptez-vous ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous acceptons deux moyens de paiement : Wave, et les espèces remises au livreur. Avec Wave, un bouton et un QR code vous sont proposés après l'envoi de votre commande."}}, {"@type": "Question", "name": "Y a-t-il une commande minimum ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, vous pouvez commander à partir d'une seule bouteille. Pour les commandes en volume (revendeurs, événements), contactez-nous via le formulaire professionnel."}}, {"@type": "Question", "name": "Comment conserver mes liqueurs ?", "acceptedAnswer": {"@type": "Answer", "text": "Tant que la bouteille est scellée, conservez-la à température ambiante, dans un endroit frais et à l'abri de la lumière. Une fois ouverte, placez-la au réfrigérateur. La Crème de Chocolat doit être agitée avant chaque ouverture et se déguste fraîche ou tiède. Réchauffez seulement la portion servie, jamais la bouteille fermée."}}, {"@type": "Question", "name": "Comment fonctionne la précommande ?", "acceptedAnswer": {"@type": "Answer", "text": "Certaines de nos éditions limitées sont proposées en précommande avant leur mise en bouteille. Vous réservez votre exemplaire en versant un acompte de 50 % du prix, et vous réglez le solde à la livraison. La disponibilité annoncée sur chaque fiche vous indique le délai estimé — nous vous contactons dès que votre bouteille est prête."}}, {"@type": "Question", "name": "Les éditions limitées sont-elles disponibles en permanence ?", "acceptedAnswer": {"@type": "Answer", "text": "Non — le Corossol et le Mangoustan sont produits en quantités limitées. Nous vous conseillons de passer commande rapidement pour ne pas manquer ces cuvées exceptionnelles."}}]}</script>
 <link rel="preload" as="image" href="img/accueil-mobile.webp?v=3" media="(max-width:768px)">
 <link rel="preload" as="image" href="img/accueil-large.webp?v=4" media="(min-width:769px)">
 </head><body>
@@ -1192,7 +1175,7 @@ try{if(localStorage.getItem('sr-cookies')==='oui')srChargerPixel();}catch(e){}</
 <div class="confiance">
   <ul>
     <li><strong>Moins de 24 h</strong><span>Livraison à Abidjan</span></li>
-    <li><strong>Mobile Money</strong><span>Ou espèces à la livraison</span></li>
+    <li><strong>Wave</strong><span>Ou espèces au livreur</span></li>
     <li><strong>Fruits ivoiriens</strong><span>Produits dans nos régions</span></li>
     <li><strong>Depuis 2014</strong><span>Liquoristerie artisanale</span></li>
   </ul>
@@ -1610,7 +1593,7 @@ try{if(localStorage.getItem('sr-cookies')==='oui')srChargerPixel();}catch(e){}</
         <span>Quels moyens de paiement acceptez-vous ?</span>
         <span class="faq-icon">+</span>
       </div>
-      <div class="faq-a">Nous acceptons le Mobile Money (Orange Money, Wave, MTN), les espèces à la livraison, ainsi que les paiements par carte bancaire via DJAMO.</div>
+      <div class="faq-a">Nous acceptons deux moyens de paiement : Wave, et les espèces remises au livreur. Avec Wave, un bouton et un QR code vous sont proposés après l'envoi de votre commande.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q" onclick="toggleFaq(this)">
@@ -1755,10 +1738,12 @@ c.addEventListener('scroll',maj,{passive:true});maj();
 <div class="order-modal-overlay" id="order-modal-overlay">
   <div class="order-modal" id="order-modal">
     <div class="order-modal-header">
-      <div class="order-modal-title">Finaliser ma commande</div>
-      <button class="order-modal-close" onclick="closeOrderModal()">✕</button>
+      <div class="order-modal-title" id="order-modal-title">Finaliser ma commande</div>
+      <button class="order-modal-close" onclick="closeOrderModal()" aria-label="Fermer">✕</button>
     </div>
-    <div class="order-modal-body">
+    <!-- Après l'envoi de la commande : le paiement -->
+    <div class="order-modal-body suite-commande" id="suite-commande" tabindex="-1" hidden></div>
+    <div class="order-modal-body" id="order-form">
 
       <!-- Récap commande -->
       <div class="order-modal-summary" id="modal-order-summary">
@@ -1813,19 +1798,11 @@ c.addEventListener('scroll',maj,{passive:true});maj();
         <p class="landmark-hint">Votre téléphone vous demandera l'autorisation. Vous pouvez aussi écrire votre adresse.</p>
       </div>
 
-      <!-- Paiement et numéro : facultatifs -->
-      <div class="order-section-title">Paiement</div>
-      <div class="order-field">
-        <label class="order-label" for="order-payment">Mode de paiement souhaité</label>
-        <select class="order-input" id="order-payment">
-          <option value="à convenir avec vous">À convenir sur WhatsApp</option>
-          <option>Wave</option>
-          <option>Orange Money</option>
-          <option>MTN</option>
-          <option>Espèces à la livraison</option>
-          <option>Carte bancaire (DJAMO)</option>
-        </select>
-        <span class="order-note">Nous confirmons votre commande et la livraison avant tout paiement.</span>
+      <!-- Paiement : deux moyens, un choix obligatoire -->
+      <div class="order-section-title" id="paiement-titre">Paiement *</div>
+      <div class="paiement-choix" id="paiement-choix" role="radiogroup" aria-labelledby="paiement-titre">
+        <label><input type="radio" name="paiement" value="wave" onchange="majPaiement()"><span><strong>Wave</strong><span id="paiement-wave"></span></span></label>
+        <label><input type="radio" name="paiement" value="especes" onchange="majPaiement()"><span><strong>Espèces au livreur</strong><span id="paiement-especes"></span></span></label>
       </div>
       <div class="order-field">
         <label class="order-label" for="order-phone">Autre numéro à joindre (facultatif)</label>
@@ -2108,8 +2085,7 @@ function renderCart(){
   const lignes=document.getElementById('cart-lignes');
   document.getElementById('cart-commune').hidden=count===0;
   if(count===0){c.innerHTML='<div class="cart-empty">Votre panier est vide.<br>Découvrez nos liqueurs ci-dessous.</div>';
-  const waveBtnE=document.getElementById('wave-pay-btn');
-  if(waveBtnE) waveBtnE.classList.remove('enabled');lignes.hidden=true;document.getElementById('cart-total-label').textContent='Total hors livraison';document.getElementById('cart-livraison').textContent='Livraison à Abidjan : '+fourchette(...FRAIS_FOURCHETTE)+' selon votre commune.';document.getElementById('cart-total-display').textContent='0 FCFA';btn.disabled=true;return;}
+  lignes.hidden=true;document.getElementById('cart-total-label').textContent='Total hors livraison';document.getElementById('cart-livraison').textContent='Livraison à Abidjan : '+fourchette(...FRAIS_FOURCHETTE)+' selon votre commune.';document.getElementById('cart-total-display').textContent='0 FCFA';btn.disabled=true;return;}
   let html='';
   Object.entries(cart).forEach(([id,qty])=>{
     const p=products.find(x=>x.id==id),sub=p.price*qty;
@@ -2129,8 +2105,6 @@ function renderCart(){
   lignes.innerHTML=lignes.hidden?'':`<div><span>Sous-total</span><span>${fcfa(sousTotal)}</span></div>`
     +(offre.remise?`<div class="offre"><span>${offre.nom} (${libelleOffre(offre)})</span><span>− ${fcfa(offre.remise)}</span></div>`:'')
     +(livre.frais?`<div><span>Livraison ${commune}</span><span>${livre.frais}</span></div>`:'');
-  const waveBtn=document.getElementById('wave-pay-btn');
-  if(waveBtn) waveBtn.classList.add('enabled');
 }
 function toggleCart(){document.getElementById('cart-overlay').classList.toggle('open');document.getElementById('cart-panel').classList.toggle('open');}
 
@@ -2155,12 +2129,75 @@ function majRecap(){
   if(livre.frais) itemsHtml += `Livraison ${commune} = ${livre.frais}\n`;
   document.getElementById('modal-items-list').textContent = itemsHtml;
   document.getElementById('modal-total-line').textContent = livre.label + ' : ' + livre.texte;
+  majPaiement();
+}
+
+// ── PAIEMENT ── deux moyens : Wave, ou espèces au livreur.
+// Lien marchand Wave de la Maison ; « amount » propose le montant au client. Vide : aucun paiement en ligne.
+const WAVE='https://pay.wave.com/m/M_ci_tPzcPNYoQOXH/c/ci/';
+const lienWave=montant=>WAVE?WAVE+'?amount='+montant:'(lien Wave à venir)';
+const choixPaiement=()=>(document.querySelector('input[name="paiement"]:checked')||{}).value||'';
+// Payer tout de suite : seulement si le total est exact et si chaque saveur est largement en stock
+// (« ok » = 6 bouteilles et plus). Sinon la Maison confirme d'abord sur WhatsApp.
+function paiementImmediat(){
+  return totalLivre(totaux().total).exact&&etatStock==='connue'
+    &&Object.entries(cart).every(([id,q])=>q<=5&&products.find(p=>p.id==id).stock==='ok');
+}
+function majPaiement(){
+  const livre=totalLivre(totaux().total);
+  document.getElementById('paiement-wave').textContent=paiementImmediat()
+    ?'Bouton et QR code juste après l\'envoi de votre commande.'
+    :livre.exact?'Vous payez dès que nous confirmons la disponibilité sur WhatsApp.'
+    :commune===AILLEURS?'Vous payez dès que nous vous donnons le total sur WhatsApp.'
+    :'Choisissez votre commune pour connaître le montant.';
+  document.getElementById('paiement-especes').textContent=livre.exact
+    ?'Préparez '+livre.texte+', livraison comprise.'
+    :commune===AILLEURS?'Nous vous donnons le total à préparer sur WhatsApp.'
+    :'Vous réglez à la réception, livraison comprise.';
+}
+function chargerQR(){
+  return window.qrcode?Promise.resolve():new Promise((ok,ko)=>{const s=document.createElement('script');s.src='/qr.js';s.onload=ok;s.onerror=ko;document.head.appendChild(s);});
+}
+// Écran affiché une fois la commande passée à WhatsApp.
+function montrerSuite(c){
+  const d=document.getElementById('suite-commande');
+  const etape=c.mode==='especes'
+    ?(c.exact?`<p>Le jour de la livraison, préparez en espèces pour le livreur :</p><p class="suite-montant">${c.texte}</p>`
+      :'<p>Nous vous donnons le total à préparer pour le livreur sur WhatsApp.</p>')
+    :c.direct?`<button type="button" class="suite-btn" id="suite-envoyee">J'ai envoyé ma commande, je paie</button>
+      <div id="suite-wave" hidden><p>Montant à payer, livraison comprise :</p><p class="suite-montant">${c.texte}</p>
+      ${WAVE?`<a class="suite-btn wave" href="${lienWave(c.total)}">Payer avec Wave</a>
+      <p>Ou touchez ce lien : <a class="lien-wave" href="${lienWave(c.total)}">${lienWave(c.total)}</a></p>
+      <details class="suite-qr"><summary>Payer avec le QR code</summary><div id="suite-qr"></div><p>Scannez-le avec le téléphone qui a votre compte Wave.</p></details>
+      <p>Vérifiez que le montant est bien ${c.texte} avant de valider. S'il n'apparaît pas, saisissez-le.</p>`:'<p class="suite-avenir">Lien de paiement Wave à venir</p>'}</div>`
+    :c.exact?`<p>Attendez notre confirmation avant de payer : nous vérifions que vos bouteilles sont disponibles. ${WAVE?'Le lien Wave est déjà dans votre message, pour un montant de '+c.texte+'.':'Lien de paiement Wave à venir.'}</p>`
+    :'<p>Nous vous donnons le total et le lien de paiement Wave sur WhatsApp. Ne payez rien avant.</p>';
+  d.innerHTML=`<p>Votre commande est écrite dans WhatsApp. <strong>Appuyez sur Envoyer</strong> pour que nous la recevions.</p>
+    <a class="suite-btn clair" href="${c.url}" target="_blank" rel="noopener">Rouvrir WhatsApp</a>`+etape;
+  document.getElementById('order-form').hidden=true;d.hidden=false;
+  document.getElementById('order-modal-title').textContent=c.direct?'Envoyer, puis payer':'Envoyer ma commande';
+  document.getElementById('order-modal').scrollTop=0;d.focus({preventScroll:true});
+  const b=document.getElementById('suite-envoyee');
+  if(!b)return;
+  b.onclick=()=>{
+    b.hidden=true;document.getElementById('suite-wave').hidden=false;
+    if(!WAVE)return;
+    const qr=d.querySelector('.suite-qr');
+    chargerQR().then(()=>{const q=qrcode(0,'M');q.addData(lienWave(c.total));q.make();
+      document.getElementById('suite-qr').innerHTML=q.createSvgTag({cellSize:4,margin:0,scalable:true,alt:'QR code Wave, '+c.texte});
+      // sur ordinateur, le QR code est ouvert d'office
+      if(window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches)qr.open=true;
+    }).catch(()=>{qr.hidden=true;});
+  };
 }
 
 function openOrderModal(){
   if(Object.keys(cart).length === 0) return;
   renderCart();
   majRecap();
+  document.getElementById('order-form').hidden=false;
+  document.getElementById('suite-commande').hidden=true;
+  document.getElementById('order-modal-title').textContent='Finaliser ma commande';
 
   // Ouvrir le modal
   document.getElementById('order-modal-overlay').classList.add('open');
@@ -2255,6 +2292,13 @@ function submitOrderForm(){
     locationStr = `📍 Adresse : ${adresse}`;
   }
 
+  const mode=choixPaiement();
+  if(!mode){
+    showFormError('Merci de choisir Wave ou espèces.');
+    document.getElementById('paiement-choix').scrollIntoView({behavior:'smooth',block:'center'});
+    return;
+  }
+
   // Construction du message WhatsApp
   let msg = `Bonjour Saveur Royale ! 🍷\nJe viens du site.\n\n`;
   msg += `👤 *${name}*\n`;
@@ -2274,12 +2318,16 @@ function submitOrderForm(){
   if(livre.frais) msg += `🚗 Livraison ${commune} : ${livre.frais}\n`;
   msg += `\n💰 *${livre.label.replace('Total','TOTAL')} : ${livre.texte}*\n\n`;
   msg += `🚗 *Livraison Yango :*\n🏘️ Commune : ${commune===AILLEURS?'hors liste, tarif à me donner':commune}\n${locationStr}\n\n`;
-  msg += `💳 Mode de paiement souhaité : ${document.getElementById('order-payment').value}\n\n`;
+  const direct=mode==='wave'&&paiementImmediat();
+  msg += mode==='especes'?`💵 *Paiement : espèces au livreur${livre.exact?', '+livre.texte:''}*\n\n`
+    :!livre.exact?`💙 *Paiement : Wave*, dès que vous me donnez le total\n\n`
+    :`💙 *Paiement : Wave, ${livre.texte}*\n${direct?'Lien de paiement :':'Je paie avec ce lien, après votre confirmation :'}\n${lienWave(total+fraisLivraison()[0])}\n\n`;
   msg += `Merci de confirmer la disponibilité${livre.exact?'':', les frais'} et l\'heure de livraison. 🙏`;
 
   if(window.fbq) fbq('track','InitiateCheckout',{value:total,currency:'XOF'});
-  window.open(`https://wa.me/2250544705530?text=${encodeURIComponent(msg)}`, '_blank');
-  closeOrderModal();
+  const url=`https://wa.me/2250544705530?text=${encodeURIComponent(msg)}`;
+  window.open(url,'_blank');
+  montrerSuite({mode,direct,url,exact:livre.exact,texte:livre.texte,total:livre.exact?total+fraisLivraison()[0]:0});
 }
 
 
@@ -2300,7 +2348,7 @@ function preorderProduct(name, price, deposit, etaText){
     + "\ud83d\udce6 Solde \u00e0 la livraison : " + solde.toLocaleString('fr-FR') + " FCFA\n\n"
     + "\u23f3 " + etaText + "\n"
     + "\ud83d\udd25 \u00c9dition limit\u00e9e\n\n"
-    + "\ud83d\udc99 Paiement de l'acompte via Wave :\nhttps://pay.wave.com/m/M_ci_tPzcPNYoQOXH/c/ci/\n"
+    + "\ud83d\udc99 Paiement de l'acompte via Wave :\n" + lienWave(deposit) + "\n"
     + "Montant \u00e0 saisir : " + deposit.toLocaleString('fr-FR') + " FCFA\n\n"
     + "Merci de me confirmer ma r\u00e9servation. \ud83d\ude4f"
   );
