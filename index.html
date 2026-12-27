@@ -1040,6 +1040,13 @@ h3.product-cat-label,h4.product-name{margin-top:0;font-weight:inherit;}
 .cart-lignes .offre{color:var(--or-clair);}
 .cart-total{margin-bottom:0.4rem;}
 .cart-livraison{font-size:0.76rem;line-height:1.6;opacity:0.85;margin-bottom:1.1rem;}
+/* ── LIEN VERS LA FICHE D'UNE SAVEUR ── */
+.lien-fiche{color:inherit;text-decoration:none;}
+a.lien-fiche-img{display:block;height:100%;}
+.product-name .lien-fiche:hover,.product-name .lien-fiche:focus-visible{color:var(--or-clair);}
+.lien-fiche:focus-visible{outline:2px solid var(--or-clair);outline-offset:3px;}
+.voir-fiche{display:inline-block;align-self:flex-start;color:var(--or);font-size:0.75rem;letter-spacing:0.08em;text-decoration:none;border-bottom:1px solid rgba(201,165,90,0.4);padding:0.5rem 0 0.2rem;margin-bottom:0.9rem;}
+.voir-fiche:hover{border-bottom-color:var(--or);}
 /* ── LIGNE DE CONFIANCE ── */
 .confiance{background:var(--noir);border-top:1px solid rgba(201,165,90,0.25);border-bottom:1px solid rgba(201,165,90,0.25);padding:1.8rem 1.5rem;}
 .confiance ul{list-style:none;margin:0 auto;padding:0;max-width:1100px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4rem;text-align:center;}
@@ -1094,7 +1101,7 @@ fbq('track', 'PageView');
 function srChargerPixel(){if(window.__srPx)return;window.__srPx=1;var t=document.createElement('script');t.async=true;t.src='https://connect.facebook.net/en_US/fbevents.js';document.head.appendChild(t);}
 try{if(localStorage.getItem('sr-cookies')==='oui')srChargerPixel();}catch(e){}</script>
 <!-- End Meta Pixel Code -->
-<script type="application/ld+json" id="sr-ld">{"@context": "https://schema.org", "@graph": [{"@type": "Store", "name": "Saveur Royale", "description": "Liqueurs et crèmes artisanales produites en Côte d'Ivoire.", "url": "https://www.saveurroyale.com/", "image": "https://www.saveurroyale.com/og-image.jpg?v=2", "telephone": "+2250544705530", "priceRange": "7000-10000 FCFA", "address": {"@type": "PostalAddress", "addressLocality": "Abidjan", "addressCountry": "CI"}, "sameAs": ["https://www.facebook.com/saveurroyale", "https://www.instagram.com/saveur_royale"]}, {"@type": "ItemList", "name": "Gamme Saveur Royale", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "Passion — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/passion.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "Bissap — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/bissap.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "Ananas — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/ananas.jpg?v=2", "offers": {"@type": "Offer", "availability": "https://schema.org/OutOfStock", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Product", "name": "Citron — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/citron.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Product", "name": "Mandarine — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/mandarine.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Product", "name": "Crème de Chocolat — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/chocolat.jpg?v=2", "offers": {"@type": "Offer", "price": "10000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Product", "name": "Crème de Bissap — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/creme_bissap.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Product", "name": "Corossol — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/corossol.jpg?v=3", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Product", "name": "Crème de Cocota — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/cocota.jpg?v=4", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Product", "name": "Liqueur de Cocota — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/liqueur_cocota.jpg?v=2", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Product", "name": "Mangoustan — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/mangoustan.jpg?v=2", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/#produits"}}}]}]}</script>
+<script type="application/ld+json" id="sr-ld">{"@context": "https://schema.org", "@graph": [{"@type": "Store", "name": "Saveur Royale", "description": "Liqueurs et crèmes artisanales produites en Côte d'Ivoire.", "url": "https://www.saveurroyale.com/", "image": "https://www.saveurroyale.com/og-image.jpg?v=2", "telephone": "+2250544705530", "priceRange": "7000-10000 FCFA", "address": {"@type": "PostalAddress", "addressLocality": "Abidjan", "addressCountry": "CI"}, "sameAs": ["https://www.facebook.com/saveurroyale", "https://www.instagram.com/saveur_royale"]}, {"@type": "ItemList", "name": "Gamme Saveur Royale", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "Passion — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/passion.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/passion/"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "Bissap — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/bissap.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/bissap/"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "Ananas — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/ananas.jpg?v=2", "offers": {"@type": "Offer", "availability": "https://schema.org/OutOfStock", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/ananas/"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Product", "name": "Citron — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/citron.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/citron/"}}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Product", "name": "Mandarine — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/mandarine.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/mandarine/"}}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Product", "name": "Crème de Chocolat — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/chocolat.jpg?v=2", "offers": {"@type": "Offer", "price": "10000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/chocolat/"}}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Product", "name": "Crème de Bissap — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/creme_bissap.jpg?v=2", "offers": {"@type": "Offer", "price": "7000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/creme-bissap/"}}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Product", "name": "Corossol — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/corossol.jpg?v=3", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/corossol/"}}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Product", "name": "Crème de Cocota — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/cocota.jpg?v=4", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/cocota/"}}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Product", "name": "Liqueur de Cocota — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/liqueur_cocota.jpg?v=2", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/liqueur-cocota/"}}}, {"@type": "ListItem", "position": 11, "item": {"@type": "Product", "name": "Mangoustan — Saveur Royale", "brand": {"@type": "Brand", "name": "Saveur Royale"}, "image": "https://www.saveurroyale.com/img/mangoustan.jpg?v=2", "offers": {"@type": "Offer", "price": "8000", "priceCurrency": "XOF", "url": "https://www.saveurroyale.com/liqueurs/mangoustan/"}}}]}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quels sont vos délais de livraison ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous livrons en moins de 24h sur Abidjan. Pour les autres villes de Côte d'Ivoire, les délais varient selon la localité — contactez-nous sur WhatsApp pour confirmer."}}, {"@type": "Question", "name": "Quels sont les frais de livraison ?", "acceptedAnswer": {"@type": "Answer", "text": "La livraison coûte 1 500 FCFA à Adjamé, Cocody, Koumassi, Marcory, au Plateau et à Treichville. Elle coûte 2 000 FCFA à Abobo, Anyama, Attécoubé, Bingerville, Port-Bouët, Songon et Yopougon, et 1 000 FCFA à Faya. Ailleurs, le tarif est communiqué à la commande."}}, {"@type": "Question", "name": "Quels moyens de paiement acceptez-vous ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous acceptons le Mobile Money (Orange Money, Wave, MTN), les espèces à la livraison, ainsi que les paiements par carte bancaire via DJAMO."}}, {"@type": "Question", "name": "Y a-t-il une commande minimum ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, vous pouvez commander à partir d'une seule bouteille. Pour les commandes en volume (revendeurs, événements), contactez-nous via le formulaire professionnel."}}, {"@type": "Question", "name": "Comment conserver mes liqueurs ?", "acceptedAnswer": {"@type": "Answer", "text": "Tant que la bouteille est scellée, conservez-la à température ambiante, dans un endroit frais et à l'abri de la lumière. Une fois ouverte, placez-la au réfrigérateur. La Crème de Chocolat doit être agitée avant chaque ouverture et se déguste fraîche ou tiède. Réchauffez seulement la portion servie, jamais la bouteille fermée."}}, {"@type": "Question", "name": "Comment fonctionne la précommande ?", "acceptedAnswer": {"@type": "Answer", "text": "Certaines de nos éditions limitées sont proposées en précommande avant leur mise en bouteille. Vous réservez votre exemplaire en versant un acompte de 50 % du prix, et vous réglez le solde à la livraison. La disponibilité annoncée sur chaque fiche vous indique le délai estimé — nous vous contactons dès que votre bouteille est prête."}}, {"@type": "Question", "name": "Les éditions limitées sont-elles disponibles en permanence ?", "acceptedAnswer": {"@type": "Answer", "text": "Non — le Corossol et le Mangoustan sont produits en quantités limitées. Nous vous conseillons de passer commande rapidement pour ne pas manquer ces cuvées exceptionnelles."}}]}</script>
 <link rel="preload" as="image" href="img/accueil-mobile.webp?v=3" media="(max-width:768px)">
 <link rel="preload" as="image" href="img/accueil-large.webp?v=4" media="(min-width:769px)">
@@ -1878,7 +1885,39 @@ const products=[
 // « Bientôt disponible » : saveur pas encore produite, jamais commandable tant que stock.json ne dit pas « low » ou « ok ».
 // Elle devient commandable toute seule dès que son stock est saisi dans l'app. Même réglage dans quiz/produits.json.
 products.filter(p=>p.bientot).forEach(p=>{p.outOfStock=true;p.stock='out';});
+// Saveurs qui ont leur page : /liqueurs/<nom>/ (pages faites par generer-fiches.js, à refaire si un prix ou un texte change).
+const FICHES=['passion','bissap','citron','mandarine','ananas','chocolat','cocota','creme_bissap','corossol','mangoustan','liqueur_cocota'];
+const lienFiche=k=>FICHES.includes(k)?'/liqueurs/'+k.replace(/_/g,'-')+'/':'';
 let cart={};
+// Le panier et la commune restent le temps de la visite, pour passer d'une fiche à l'accueil sans rien perdre.
+function garderPanier(){try{sessionStorage.setItem('sr-panier',JSON.stringify({cart,commune}));}catch(e){}}
+function reprendrePanier(){
+  try{
+    const s=JSON.parse(sessionStorage.getItem('sr-panier')||'{}'),c={};
+    Object.entries(s.cart||{}).forEach(([id,q])=>{if(products.some(p=>p.id==id)&&Number.isInteger(q)&&q>0&&q<1000)c[id]=q;});
+    cart=c;
+    if(s.commune===AILLEURS||Object.prototype.hasOwnProperty.call(FRAIS_LIVRAISON,s.commune))commune=s.commune;
+  }catch(e){}
+}
+// Une fois le stock lu : retire du panier repris ce qui est épuisé, puis suit le lien « Ajouter au panier » d'une fiche.
+function suiteStock(){
+  Object.keys(cart).forEach(id=>{if(products.find(p=>p.id==id).outOfStock)delete cart[id];});
+  renderCart();
+  const u=new URL(location.href),k=u.searchParams.get('ajouter');
+  if(!k)return;
+  u.searchParams.delete('ajouter');
+  try{history.replaceState(null,'',u.pathname+u.search+u.hash);}catch(e){}
+  ajouterDepuisFiche(k);
+}
+function ajouterDepuisFiche(k){
+  const p=products.find(x=>x.key===k);
+  if(!p)return;
+  if(p.outOfStock){goTo('produits');return;}
+  cart[p.id]=(cart[p.id]||0)+1;
+  renderCart();ouvrirPanier();
+  if(window.fbq) fbq('track','AddToCart',{content_name:p.name,value:p.price,currency:'XOF'});
+}
+window.addEventListener('pageshow',e=>{if(e.persisted){reprendrePanier();remplirCommunes();renderCart();}});
 // Disponibilité : 'attente' tant que stock.json n'est pas lu, 'connue' ensuite, 'inconnue' si la lecture échoue.
 let etatStock='attente';
 const fcfa=n=>n.toLocaleString('fr-FR')+' FCFA';
@@ -1989,7 +2028,8 @@ function renderProducts(){
           <span class="serie-label"><strong>${left}</strong> bouteilles restantes sur ${p.serie}</span>
         </div>`;
       }
-      const vis=img?`<div class="product-img-wrap">${ribbon}<img src="${img}" alt="${p.name}" loading="lazy"></div>`:`<div class="product-emoji">${ribbon}${p.emoji}</div>`;
+      const fiche=lienFiche(p.key),photo=`<img src="${img}" alt="${p.name}" loading="lazy">`;
+      const vis=img?`<div class="product-img-wrap">${ribbon}${fiche?`<a class="lien-fiche lien-fiche-img" href="${fiche}" tabindex="-1" aria-hidden="true">${photo}</a>`:photo}</div>`:`<div class="product-emoji">${ribbon}${p.emoji}</div>`;
       const badge=p.badge?`<span class="product-badge">${p.badge}</span>`:'';
       const specs=p.specs?`<div class="product-specs">${p.specs}</div>`:'';
       const allergene=p.allergene?`<p class="product-allergene">${p.allergene}</p>`:'';
@@ -2022,7 +2062,7 @@ function renderProducts(){
         ? `<button class="preorder-btn" onclick="preorderProduct('${safeName}',${p.price},${dep},'${(etaTxt||'Disponible sous 30 jours').replace(/'/g,"\\'")}')">Précommander</button>`
         : `<button class="add-to-cart" onclick="addToCart(${p.id})"${etatStock==='attente'?' disabled':''}>Sélectionner</button>`;
       const cardClass = p.outOfStock && !bientot ? 'product-card out-of-stock' : 'product-card';
-      return `<div class="${cardClass}">${vis}<div class="product-body">${badge}<h4 class="product-name">${p.name}</h4><div class="product-desc">${p.desc}</div>${specs}${allergene}${stockHtml}${eta}${serieHtml}<div class="product-footer"><div class="product-price">${p.price.toLocaleString('fr-FR')} FCFA<span class="prix-euro"> · ≈ ${(p.price/655.957).toFixed(2).replace('.',',')} €</span></div>${stockBtn}</div></div></div>`;
+      return `<div class="${cardClass}">${vis}<div class="product-body">${badge}<h4 class="product-name">${fiche?`<a class="lien-fiche" href="${fiche}">${p.name}</a>`:p.name}</h4><div class="product-desc">${p.desc}</div>${fiche?`<a class="voir-fiche" href="${fiche}">Voir la fiche</a>`:''}${specs}${allergene}${stockHtml}${eta}${serieHtml}<div class="product-footer"><div class="product-price">${p.price.toLocaleString('fr-FR')} FCFA<span class="prix-euro"> · ≈ ${(p.price/655.957).toFixed(2).replace('.',',')} €</span></div>${stockBtn}</div></div></div>`;
     }).join('');
   });
   document.getElementById('products-grid').innerHTML=out;
@@ -2061,6 +2101,7 @@ function addToCart(id){
 }
 function changeQty(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];renderCart();}
 function renderCart(){
+  garderPanier();
   const count=Object.values(cart).reduce((a,b)=>a+b,0);
   document.getElementById('cart-count').textContent=count;
   const c=document.getElementById('cart-items-container'),btn=document.getElementById('order-btn');
@@ -2308,7 +2349,7 @@ function closeToast(){
 
 function recommendProduct(){
   if(!lastAddedProduct) return;
-  const msg = encodeURIComponent('✨ Je viens de découvrir la ' + lastAddedProduct.name + ' de Saveur Royale® et je pense que ça va te plaire !\n\nCommande sur : https://www.saveurroyale.com');
+  const msg = encodeURIComponent('✨ Je viens de découvrir la ' + lastAddedProduct.name + ' de Saveur Royale® et je pense que ça va te plaire !\n\nCommande sur : https://www.saveurroyale.com' + lienFiche(lastAddedProduct.key));
   window.open('https://wa.me/?text=' + msg, '_blank');
   closeToast();
 }
@@ -2388,10 +2429,10 @@ function sendProRequest(){
   window.open(`https://wa.me/2250544705530?text=${encodeURIComponent(msg)}`,'_blank');
 }
 
-remplirCommunes();renderProducts();renderCart();majFetes();
+reprendrePanier();remplirCommunes();renderProducts();renderCart();majFetes();
 setInterval(function(){const b=document.getElementById('fetes');if(b&&b.hidden===fetesActives()){majFetes();renderCart();}},30000);
 // Réseau trop lent ou fichier absent : après 8 s, la commande redevient possible, disponibilité confirmée sur WhatsApp.
-function stockInconnu(){if(etatStock!=='attente')return;etatStock='inconnue';renderProducts();majFetes();}
+function stockInconnu(){if(etatStock!=='attente')return;etatStock='inconnue';renderProducts();majFetes();suiteStock();}
 setTimeout(stockInconnu,8000);
 // Disponibilités réelles : stock.json est mis à jour depuis le stock de l'app (aucune quantité publiée).
 fetch('stock.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{
@@ -2399,7 +2440,7 @@ fetch('stock.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{
   etatStock='connue';
   products.forEach(p=>{const e=d.etats[p.key];if(!e||p.preorder)return;
     p.outOfStock=e==='out';p.stock=e==='out'?'out':e;});
-  renderProducts();majFetes();
+  renderProducts();majFetes();suiteStock();
   // Fiches produits pour Google : disponibilité d'après le même stock (aucune quantité publiée)
   try{const ld=document.getElementById('sr-ld'),g=JSON.parse(ld.textContent);
     g['@graph'].forEach(n=>{if(n['@type']!=='ItemList')return;
