@@ -1,8 +1,8 @@
 {
-  "maj": "2026-12-27",
+  "maj": "2026-12-28",
   "regle": "0 bouteille = out, 1 à 5 = low, 6 et plus = ok",
   "etats": {
-    "passion": "ok",
+    "passion": "out",
     "chocolat": "ok",
     "citron": "ok",
     "ananas": "ok",
@@ -10,8 +10,8 @@
     "creme_bissap": "out",
     "corossol": "ok",
     "mandarine": "ok",
-    "mangoustan": "ok",
-    "cocota": "ok",
+    "mangoustan": "low",
+    "cocota": "low",
     "liqueur_cocota": "ok"
   }
 }
