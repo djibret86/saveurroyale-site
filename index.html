@@ -1192,7 +1192,7 @@ try{if(localStorage.getItem('sr-cookies')==='oui')srChargerPixel();}catch(e){}</
   <div class="products-header">
     <span class="section-label">Notre sélection exclusive</span>
     <h2 class="section-title">Notre <em>Gamme</em></h2>
-    <p class="packs" id="packs" hidden>Duo : 1&nbsp;000 FCFA offerts. Trio : 2&nbsp;000 FCFA offerts.<br>Composez le vôtre, la remise se fait au panier.</p>
+    <p class="packs" id="packs" hidden>Duo : 1&nbsp;000 FCFA offerts. Trio : 2&nbsp;000 FCFA offerts, hors Crème de Chocolat.<br>Composez le vôtre, la remise se fait au panier.</p>
   </div>
   <div class="products-grid" id="products-grid"></div>
 </section>
@@ -1913,12 +1913,12 @@ const FRAICHEUR=['citron','mandarine','corossol'];
 const HORS_REMISE=['chocolat'];
 function fetesActives(){return Date.now()<FETES_FIN;}
 // Les Fêtes Royales : Trio 3 000 et Duo 2 000 FCFA offerts, avec au moins une saveur fraîcheur, hors Crème de Chocolat.
-// Le reste de l'année : Trio 2 000 et Duo 1 000 FCFA offerts, sur toutes les liqueurs et crèmes.
+// Le reste de l'année : Trio 2 000 et Duo 1 000 FCFA offerts, sur toutes les saveurs, hors Crème de Chocolat.
 function offrePacks(){
   const fetes=fetesActives();
   let n=0,f=0;
   Object.entries(cart).forEach(([id,q])=>{const k=products.find(x=>x.id==id).key;
-    if(fetes&&HORS_REMISE.includes(k))return;n+=q;if(!fetes||FRAICHEUR.includes(k))f+=q;});
+    if(HORS_REMISE.includes(k))return;n+=q;if(!fetes||FRAICHEUR.includes(k))f+=q;});
   const trios=Math.min(Math.floor(n/3),f);
   const duos=(n-3*trios>=2&&f-trios>=1)?Math.min(Math.floor((n-3*trios)/2),f-trios):0;
   return{nom:fetes?'Les Fêtes Royales':'Offre pack',trios,duos,remise:fetes?3000*trios+2000*duos:2000*trios+1000*duos};

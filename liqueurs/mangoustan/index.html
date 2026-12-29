@@ -116,7 +116,7 @@ body{margin:0;background:#080604}
       <a class="f-btn" id="f-prevenir" href="https://wa.me/2250544705530?text=Bonjour%20Saveur%20Royale%2C%20je%20viens%20du%20site%20et%20je%20souhaite%20%C3%AAtre%20pr%C3%A9venu(e)%20d%C3%A8s%20que%20la%20Liqueur%20de%20Mangoustan%20sera%20disponible.%20Merci%20!" target="_blank" rel="noopener" hidden>Me prévenir du retour</a>
       <a class="f-btn f-clair" id="f-wa" href="https://wa.me/2250544705530?text=Bonjour%20Saveur%20Royale%2C%20je%20viens%20du%20site%20et%20je%20souhaite%20commander%20%3A%20Liqueur%20de%20Mangoustan%2C%208%20000%20FCFA." target="_blank" rel="noopener">Commander sur WhatsApp</a>
     </div>
-    <p class="f-duo" id="f-duo">Duo : ajoutez une deuxième bouteille, 1&nbsp;000&nbsp;FCFA offerts.</p>
+    <p class="f-duo" id="f-duo">Duo : ajoutez une deuxième bouteille (hors Crème de Chocolat), 1&nbsp;000&nbsp;FCFA offerts.</p>
     <a class="f-lien" href="https://wa.me/?text=Je%20viens%20de%20d%C3%A9couvrir%20la%20Liqueur%20de%20Mangoustan%20de%20Saveur%20Royale%C2%AE%20et%20je%20pense%20que%20%C3%A7a%20va%20te%20plaire%20!%0A%0Ahttps%3A%2F%2Fwww.saveurroyale.com%2Fliqueurs%2Fmangoustan%2F" target="_blank" rel="noopener">Envoyer cette page à un proche</a>
   </div>
 </section>
@@ -152,8 +152,8 @@ function fiche(racine){
   var epuise=!!f.dataset.bientot;
   function duo(){
     var fetes=Date.now()<Date.UTC(2027,0,1),d=$('f-duo');
-    d.hidden=epuise||(fetes&&cle==='chocolat');
-    d.textContent=!fetes?'Duo : ajoutez une deuxième bouteille, 1\u00a0000\u00a0FCFA offerts.'
+    d.hidden=epuise||cle==='chocolat';
+    d.textContent=!fetes?'Duo : ajoutez une deuxième bouteille (hors Crème de Chocolat), 1\u00a0000\u00a0FCFA offerts.'
       :FRAICHEUR.indexOf(cle)>=0?'Duo des fêtes, jusqu\'au 31 décembre : ajoutez une deuxième bouteille (hors Crème de Chocolat), 2\u00a0000\u00a0FCFA offerts.'
       :'Duo des fêtes, jusqu\'au 31 décembre : ajoutez Citron, Mandarine ou Corossol, 2\u00a0000\u00a0FCFA offerts.';
   }
