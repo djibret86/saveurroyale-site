@@ -10,6 +10,9 @@ RewriteRule ^(.*)$ https://www.saveurroyale.com/$1 [L,R=301]
 RewriteRule ^index\.php/.+$ / [L,R=301]
 RewriteRule ^(product|produit|store|shop|boutique|panier|cart|checkout|commande|my-account|mon-compte|product-category|categorie-produit)(/.*)?$ / [L,R=301]
 
+# 2 bis. /liqueurs/ seul (dossier sans page) -> la gamme sur l'accueil ; /liqueurs/<saveur>/ n'est pas concerné
+RewriteRule ^liqueurs/?$ /#produits [L,NE,R=302]
+
 # 3. Toute autre adresse inconnue affiche le site plutôt qu'une page d'erreur
 ErrorDocument 404 /404.html
 # ===== fin du bloc Saveur Royale =====
